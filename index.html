@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>여의도고 1학년 통합과학1 - 1학기 중간고사 기출분석 | 최과학 과학전문학원</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1e3a5f; --navy2:#2c5282; --bg:#f7fafc;
+  --red:#e63946; --orange:#f4a261; --teal:#2a9d8f;
+  --hw-bg:#fef3c7; --hw-fg:#b45309;
+  --kakao:#FEE500; --kakao-fg:#3C1E1E;
+  --ink:#1a202c; --muted:#4a5568; --line:#e2e8f0; --card:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{font-family:'Noto Sans KR',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-weight:400}
+.wrap{max-width:920px;margin:0 auto;padding:16px}
+
+/* COVER */
+.cover{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;border-radius:20px;padding:32px 24px;text-align:center;box-shadow:0 10px 30px rgba(30,58,95,.25);position:relative;overflow:hidden;margin-top:8px}
+.cover::after{content:"";position:absolute;width:300px;height:300px;background:radial-gradient(circle,rgba(255,255,255,.08) 0%,transparent 70%);top:-100px;right:-100px;border-radius:50%}
+.badge{display:inline-block;background:var(--kakao);color:var(--kakao-fg);font-weight:900;font-size:13px;padding:8px 16px;border-radius:999px;margin-bottom:18px;letter-spacing:.5px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.cover h1{font-size:24px;font-weight:900;line-height:1.35;margin-bottom:10px;position:relative;z-index:1}
+.cover .sub{font-size:14px;opacity:.95;margin-bottom:18px;position:relative;z-index:1}
+.cover .meta{display:inline-flex;flex-wrap:wrap;gap:8px;justify-content:center;position:relative;z-index:1}
+.cover .meta span{background:rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:500}
+
+/* SECTIONS */
+section{margin:24px 0}
+h2.sec{font-size:20px;font-weight:900;color:var(--navy);padding-left:14px;border-left:5px solid var(--navy);margin-bottom:14px;line-height:1.3}
+h2.sec small{display:block;font-size:12px;color:var(--muted);font-weight:500;margin-top:2px}
+.card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 2px 12px rgba(30,58,95,.06);border:1px solid var(--line)}
+
+/* QUICK INFO */
+.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.quick .item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.quick .item .lbl{font-size:11px;color:var(--muted);font-weight:500;margin-bottom:4px}
+.quick .item .val{font-size:18px;font-weight:900;color:var(--navy)}
+.quick .item .unit{font-size:11px;color:var(--muted);font-weight:500;margin-left:2px}
+
+/* CHARTS */
+.charts{display:grid;grid-template-columns:1fr;gap:14px}
+.chart-wrap{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.chart-wrap h3{font-size:14px;font-weight:700;color:var(--navy);margin-bottom:10px;text-align:center}
+.chart-box{position:relative;height:260px}
+
+@media(min-width:720px){
+  .wrap{padding:24px}
+  .cover{padding:48px 32px}
+  .cover h1{font-size:30px}
+  .cover .sub{font-size:16px}
+  .badge{font-size:14px}
+  h2.sec{font-size:24px}
+  .quick{grid-template-columns:repeat(4,1fr)}
+  .charts{grid-template-columns:1fr 1fr}
+  .chart-box{height:280px}
+}
+
+/* TABLE */
+.table-scroll{overflow-x:auto;border-radius:12px;border:1px solid var(--line);background:var(--card);-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:12px;min-width:560px}
+thead{background:var(--navy);color:#fff;position:sticky;top:0}
+th{padding:10px 6px;font-weight:700;font-size:11px;text-align:center;white-space:nowrap}
+td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:#f7fafc}
+td.left{text-align:left}
+td.num{font-weight:700;color:var(--navy)}
+.dot{display:inline-block;width:38px;text-align:center;padding:3px 0;border-radius:6px;font-size:10px;font-weight:700;color:#fff}
+.dot.h{background:var(--teal)}
+.dot.m{background:var(--orange)}
+.dot.s{background:var(--red)}
+
+/* DISCRIM CARDS */
+.discrim{display:grid;grid-template-columns:1fr;gap:12px}
+.dc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:14px}
+.dc .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px}
+.dc .qno{font-weight:900;color:var(--red);font-size:15px}
+.dc .pts{font-size:11px;color:var(--muted);background:#fff5f5;padding:3px 8px;border-radius:6px;font-weight:700}
+.dc .topic{font-size:13px;color:var(--navy);font-weight:700;margin-bottom:6px}
+.dc .why{font-size:12px;color:var(--muted);line-height:1.55}
+
+/* HANDWRITTEN */
+.hw-section{background:var(--hw-bg);border:2px dashed var(--hw-fg);border-radius:14px;padding:18px}
+.hw-section h2.sec{color:var(--hw-fg);border-left-color:var(--hw-fg);margin-bottom:6px}
+.hw-note{font-size:12px;color:var(--hw-fg);font-weight:500;margin-bottom:14px}
+.hw-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.hw-card{background:#fff;border:1px solid var(--hw-fg);border-radius:10px;overflow:hidden;cursor:zoom-in;transition:transform .15s}
+.hw-card:active{transform:scale(.98)}
+.hw-card img{width:100%;height:auto;display:block}
+.hw-card .cap{padding:8px 10px;background:var(--hw-fg);color:#fff;font-size:12px;font-weight:700;text-align:center}
+
+/* INSIGHT */
+.insight-grid{display:grid;grid-template-columns:1fr;gap:10px}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;border-top:4px solid var(--navy2)}
+.ic h4{font-size:13px;font-weight:900;color:var(--navy);margin-bottom:6px}
+.ic p{font-size:12px;color:var(--muted);line-height:1.6}
+
+/* GRADE BOX */
+.grade-box{background:linear-gradient(135deg,#fff8e1 0%,#fef3c7 100%);border:2px solid var(--hw-fg);border-radius:14px;padding:16px;margin-top:12px}
+.grade-box h4{font-size:13px;color:var(--hw-fg);font-weight:900;margin-bottom:6px;text-align:center}
+.grade-box .src{font-size:10px;color:var(--muted);text-align:center;margin-bottom:10px;font-style:italic}
+.grade-row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.grade-cell{background:#fff;border-radius:8px;padding:10px 4px;text-align:center;border:1px solid var(--hw-fg)}
+.grade-cell .g{font-size:14px;font-weight:900;color:var(--navy)}
+.grade-cell .s{font-size:11px;font-weight:700;color:var(--red);margin-top:2px}
+
+/* TIER CARDS */
+.tier{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+.tc{border-radius:12px;padding:14px;color:#fff}
+.tc.t1{background:linear-gradient(135deg,#2a9d8f,#1f7a6f)}
+.tc.t2{background:linear-gradient(135deg,#f4a261,#e08a3e)}
+.tc.t3{background:linear-gradient(135deg,#e63946,#c9293a)}
+.tc h4{font-size:13px;font-weight:900;margin-bottom:4px}
+.tc .score{font-size:22px;font-weight:900;margin-bottom:6px}
+.tc .desc{font-size:11px;line-height:1.5;opacity:.95}
+
+/* SCOPE */
+.scope-list{display:grid;grid-template-columns:1fr;gap:8px}
+.sl{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--navy2);border-radius:10px;padding:10px 14px}
+.sl .ch{font-size:11px;color:var(--navy2);font-weight:700;margin-bottom:2px}
+.sl .nm{font-size:13px;color:var(--ink);font-weight:700}
+
+/* ROADMAP */
+.road{display:grid;grid-template-columns:1fr;gap:10px}
+.wk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;border-left:5px solid var(--navy)}
+.wk .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;flex-wrap:wrap;gap:6px}
+.wk .num{background:var(--navy);color:#fff;padding:3px 10px;border-radius:6px;font-size:11px;font-weight:900}
+.wk .date{font-size:11px;color:var(--muted);font-weight:500}
+.wk .topic{font-size:14px;font-weight:900;color:var(--navy);margin-bottom:4px}
+.wk .goal{font-size:12px;color:var(--muted);line-height:1.55}
+
+/* STRATEGY */
+.strat{display:grid;grid-template-columns:1fr;gap:10px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;gap:12px;align-items:flex-start}
+.st .ico{flex:0 0 36px;height:36px;background:var(--navy);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px}
+.st .body h4{font-size:13px;font-weight:900;color:var(--navy);margin-bottom:4px}
+.st .body p{font-size:12px;color:var(--muted);line-height:1.55}
+
+/* FOOTER */
+.footer{background:var(--navy);color:#fff;border-radius:16px;padding:24px 18px;margin-top:32px;text-align:center}
+.footer .logo{font-size:13px;font-weight:900;letter-spacing:1px;opacity:.85;margin-bottom:6px}
+.footer .name{font-size:18px;font-weight:900;margin-bottom:14px}
+.footer .btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.footer a.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;font-size:12px;font-weight:700;text-decoration:none;transition:transform .15s}
+.footer a.btn:active{transform:scale(.95)}
+.footer a.btn.kakao{background:var(--kakao);color:var(--kakao-fg)}
+.footer a.btn.home{background:#fff;color:var(--navy)}
+.footer .copy{margin-top:14px;font-size:10px;opacity:.6}
+
+/* FLOATING */
+.float{position:fixed;bottom:16px;right:16px;display:flex;flex-direction:column;gap:8px;z-index:50}
+.float a{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:22px;box-shadow:0 6px 16px rgba(0,0,0,.25);transition:transform .15s}
+.float a:active{transform:scale(.92)}
+.float a.k{background:var(--kakao)}
+.float a.h{background:var(--navy);color:#fff}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:16px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:8px;box-shadow:0 0 40px rgba(255,255,255,.1)}
+.lb-close{position:absolute;top:16px;right:16px;width:40px;height:40px;background:rgba(255,255,255,.15);color:#fff;border:none;border-radius:50%;font-size:22px;cursor:pointer;backdrop-filter:blur(6px)}
+
+@media(min-width:720px){
+  .discrim{grid-template-columns:1fr 1fr}
+  .hw-grid{grid-template-columns:1fr 1fr}
+  .insight-grid{grid-template-columns:1fr 1fr}
+  .tier{grid-template-columns:repeat(3,1fr)}
+  .scope-list{grid-template-columns:1fr 1fr}
+  .strat{grid-template-columns:1fr 1fr}
+  table{font-size:13px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- COVER -->
+<div class="cover">
+  <span class="badge">최과학 과학전문학원</span>
+  <h1>여의도고 1학년 통합과학1<br>1학기 중간고사 기출분석</h1>
+  <p class="sub">2026학년도 1학기 기말고사 대비 학습 가이드</p>
+  <div class="meta">
+    <span>📅 2026.4.28(화) 시행</span>
+    <span>📝 객관식 20 + 서답형 5</span>
+    <span>🎯 100점</span>
+  </div>
+</div>
+
+<!-- 2. QUICK INFO -->
+<section>
+  <h2 class="sec">📌 시험 한눈에 보기</h2>
+  <div class="quick">
+    <div class="item"><div class="lbl">총점</div><div class="val">100<span class="unit">점</span></div></div>
+    <div class="item"><div class="lbl">객관식</div><div class="val">20<span class="unit">문항 / 80점</span></div></div>
+    <div class="item"><div class="lbl">서답형</div><div class="val">5<span class="unit">문항 / 20점</span></div></div>
+    <div class="item"><div class="lbl">변별 문항</div><div class="val">6<span class="unit">개 / 22.8점</span></div></div>
+  </div>
+</section>
+
+<!-- 3. CHARTS -->
+<section>
+  <h2 class="sec">📊 단원별 출제 비중 · 난이도 분포 <small>점수 기준 (총 100점 검증 완료)</small></h2>
+  <div class="charts">
+    <div class="chart-wrap">
+      <h3>단원별 출제 비중 (점수 %)</h3>
+      <div class="chart-box"><canvas id="unitChart"></canvas></div>
+    </div>
+    <div class="chart-wrap">
+      <h3>난이도 분포 (점수)</h3>
+      <div class="chart-box"><canvas id="diffChart"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. FULL ANALYSIS TABLE -->
+<section>
+  <h2 class="sec">🔍 25문항 전체 분석표 <small>객관식 20 · 서답형 5</small></h2>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>번호</th><th>대단원</th><th>핵심 개념</th><th>배점</th><th>난이도</th><th>코멘트</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="num">1</td><td>I 과학의 기초</td><td class="left">미시·거시세계 / 규모</td><td>3.7</td><td><span class="dot h">하</span></td><td class="left">교과서 도입부 직설</td></tr>
+        <tr><td class="num">2</td><td>I 과학의 기초</td><td class="left">SI 기본량 7개</td><td>3.6</td><td><span class="dot h">하</span></td><td class="left">압력은 유도량</td></tr>
+        <tr><td class="num">3</td><td>III 역학시스템</td><td class="left">자유낙하 v=20m/s, p-q거리 15m</td><td>4.5</td><td><span class="dot m">중</span></td><td class="left">2초+0.5초 구간 분리 계산</td></tr>
+        <tr><td class="num">4</td><td>III 역학시스템</td><td class="left">수평투사 동시도달 (h, 2h)</td><td>4.2</td><td><span class="dot s">상</span></td><td class="left">B 낙하시간 √2배 → 가속도 동일 함정</td></tr>
+        <tr><td class="num">5</td><td>III 역학시스템</td><td class="left">자유낙하 동시 가만히 놓기</td><td>4.0</td><td><span class="dot m">중</span></td><td class="left">중력 크기 5배, 시간·속도는 같음</td></tr>
+        <tr><td class="num">6</td><td>I 과학의 기초</td><td class="left">미세먼지 농도 단위 μg/m³</td><td>3.5</td><td><span class="dot h">하</span></td><td class="left">경보 기준 헷갈림 주의</td></tr>
+        <tr><td class="num">7</td><td>I 과학의 기초</td><td class="left">디지털·아날로그 신호</td><td>3.7</td><td><span class="dot h">하</span></td><td class="left">스마트폰=디지털 처리</td></tr>
+        <tr><td class="num">8</td><td>II 원소의 주기성</td><td class="left">멘델레예프·모즐리·현대 주기율표</td><td>4.0</td><td><span class="dot h">하</span></td><td class="left">7주기까지 존재 함정</td></tr>
+        <tr><td class="num">9</td><td>II 원소의 주기성</td><td class="left">비금속·할로젠 개수 (a, b)</td><td>4.3</td><td><span class="dot m">중</span></td><td class="left">주기율표 위치 정확히 읽기</td></tr>
+        <tr><td class="num">10</td><td>II 원소의 주기성</td><td class="left">분류 흐름도 He·Li·Cl·K·Br</td><td>4.5</td><td><span class="dot s">상</span></td><td class="left">상온 고체/2주기/원자번호 비교</td></tr>
+        <tr><td class="num">11</td><td>III 생명시스템</td><td class="left">생명시스템 단위 (세포→조직→…)</td><td>3.5</td><td><span class="dot h">하</span></td><td class="left">동·식물 구성단계 동일</td></tr>
+        <tr><td class="num">12</td><td>III 생명시스템</td><td class="left">세포소기관 표 (라이보솜·엽록체)</td><td>4.2</td><td><span class="dot m">중</span></td><td class="left">소포체 특징 매칭으로 A·B 결정</td></tr>
+        <tr><td class="num">13</td><td>III 생명시스템</td><td class="left">세포막 구조·물질 이동 경로</td><td>3.8</td><td><span class="dot m">중</span></td><td class="left">인지질 친수/소수 + 단백질 통로</td></tr>
+        <tr><td class="num">14</td><td>III 생명시스템</td><td class="left">적혈구 삼투 (저장·등장·고장)</td><td>4.2</td><td><span class="dot m">중</span></td><td class="left">적혈구는 세포벽 없음 함정</td></tr>
+        <tr><td class="num">15</td><td>III 효소</td><td class="left">카탈레이스 농도 그래프 (ELS)</td><td>4.3</td><td><span class="dot s">상</span></td><td class="left">⊙ㄴㄷ 정체 파악 + pH 활성</td></tr>
+        <tr><td class="num">16</td><td>II 우주 초기</td><td class="left">빅뱅 사건 순서</td><td>3.9</td><td><span class="dot h">하</span></td><td class="left">기본입자→양성자·중성자→He핵→원자</td></tr>
+        <tr><td class="num">17</td><td>II 지구·생명체 원소</td><td class="left">태양계 형성 (성운→원반→행성)</td><td>4.1</td><td><span class="dot h">하</span></td><td class="left">원시태양 1000만K 정확히</td></tr>
+        <tr><td class="num">18</td><td>II 지구·생명체 원소</td><td class="left">지구 구성 원소 + 게성운</td><td>4.0</td><td><span class="dot m">중</span></td><td class="left">큰 별 핵융합 순서 (가벼운→무거운)</td></tr>
+        <tr><td class="num">19</td><td>II 우주 초기</td><td class="left">우주 배경복사 (가모 1948·펜지어스 1964)</td><td>4.2</td><td><span class="dot m">중</span></td><td class="left">38만년 시점·적외선 대신 마이크로파</td></tr>
+        <tr><td class="num">20</td><td>II 우주 초기</td><td class="left">A별 흡수스펙트럼 + 수소 방출선</td><td>3.8</td><td><span class="dot s">상</span></td><td class="left">흡수선=저온기체 통과 / 수소 외 원소 존재 함정</td></tr>
+        <tr><td class="num">서1</td><td>III 역학시스템</td><td class="left">자유낙하+수평투사 v, B 높이</td><td>5.0</td><td><span class="dot m">중</span><span class="dot s" style="margin-left:3px">상</span></td><td class="left">(1) 5m/s (2) 45m — 동시 낙하시간 3초</td></tr>
+        <tr><td class="num">서2</td><td>II 지구·생명체 원소</td><td class="left">태양 정도 별 핵융합 순서·온도</td><td>5.0</td><td><span class="dot m">중</span></td><td class="left">수소→He(1000만K)→C·O(1억K)</td></tr>
+        <tr><td class="num">서3</td><td>I 기본량과 측정</td><td class="left">에탄올 밀도 - 영점/보고서 수정</td><td>2.0</td><td><span class="dot h">하</span></td><td class="left">(1) 빈 실린더 무게 포함 (2) 가까운 눈금→그 아래 눈금</td></tr>
+        <tr><td class="num">서4</td><td>II 원소의 주기성</td><td class="left">알칼리금속 보관 - 물 반응·보관법</td><td>3.0</td><td><span class="dot h">하</span></td><td class="left">H₂ 발생·염기성 / 석유(등유) 속 보관</td></tr>
+        <tr><td class="num">서5</td><td>III 효소</td><td class="left">효소 X 활성·기질특이성</td><td>5.0</td><td><span class="dot m">중</span><span class="dot s" style="margin-left:3px">상</span></td><td class="left">(1) 활성화에너지↓ 반응속도↑ (2) 활성부위 A 입체구조 일치 기질만 반응</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 5. DISCRIMINATION TOP 6 -->
+<section>
+  <h2 class="sec">🎯 핵심 변별 문항 TOP 6 <small>상 등급 22.8점 — 이걸 잡으면 A</small></h2>
+  <div class="discrim">
+    <div class="dc"><div class="head"><span class="qno">객 4번</span><span class="pts">4.2점</span></div>
+      <div class="topic">수평투사 동시도달 (높이 h, 2h)</div>
+      <div class="why">A·B 동시 P점 도달 → 낙하시간 같음 함정. 실제로는 2h 높이의 B가 √2배 시간 걸림. 가속도 동일(g) 개념을 정확히 알아야 ㄷ선지 거를 수 있음.</div></div>
+    <div class="dc"><div class="head"><span class="qno">객 10번</span><span class="pts">4.5점</span></div>
+      <div class="topic">분류 흐름도 He·Li·Cl·K·Br</div>
+      <div class="why">상온 고체 분류 후 2주기 원소 판단. ⓒ·ⓓ 중 원자번호가 더 큰 게 Br(35) - K(19)이므로 ⓓ=K. ㈎ 기준 "상온에서 무색"은 모든 원소에 부적절.</div></div>
+    <div class="dc"><div class="head"><span class="qno">객 15번</span><span class="pts">4.3점</span></div>
+      <div class="topic">카탈레이스 그래프 (ㄱ·ㄴ·ㄷ 정체)</div>
+      <div class="why">ㄱ=H₂O₂(감소) / ㄴ=ES복합체 / ㄷ=자유 효소. t₁이 t₂보다 [ES] 높아 반응속도 큼. III번 NaOH→pH 부적절로 활성↓.</div></div>
+    <div class="dc"><div class="head"><span class="qno">객 20번</span><span class="pts">3.8점</span></div>
+      <div class="topic">A별 흡수스펙트럼 + 수소 방전관</div>
+      <div class="why">(가)에 검은 흡수선 → 수소 흡수선 위치 일치 = 수소 존재. 단 "수소 외 다른 원소 없다"는 비약 (다른 원소 흡수선 가능). (나)는 광원→저온기체가 아닌 방전관 방출.</div></div>
+    <div class="dc"><div class="head"><span class="qno">서1 (2)</span><span class="pts">3점</span></div>
+      <div class="topic">B가 던져진 높이</div>
+      <div class="why">A 자유낙하 시간 3초 → A 낙하거리 H_A=½·10·9=45m. B도 동시 도달이므로 H_B=45m. 풀이과정에 H=½gt² 공식 명시 + t=3s 근거 서술 필수.</div></div>
+    <div class="dc"><div class="head"><span class="qno">서5 (2)</span><span class="pts">3점</span></div>
+      <div class="topic">효소 기질특이성 + A 활성부위</div>
+      <div class="why">라이페이스가 지방만 분해, 녹말 못 함 = 기질특이성. (가)의 효소X 활성부위 A 입체구조와 일치하는 기질만 결합 → A 명시 필수.</div></div>
+  </div>
+</section>
+
+<!-- 6. HANDWRITTEN -->
+<section class="hw-section">
+  <h2 class="sec">✍️ 미영쌤 손풀이 답지 (5문항)</h2>
+  <p class="hw-note">📌 사진 클릭 시 확대 · 변별 문항 위주로 풀이과정 수기 정리</p>
+  <div class="hw-grid">
+    <div class="hw-card" onclick="lb('handwritten/hw03.jpg')"><img src="handwritten/hw03.jpg" alt="객3 자유낙하 손풀이" loading="lazy"><div class="cap">객 3번 · 자유낙하 v=20m/s, p-q거리 15m</div></div>
+    <div class="hw-card" onclick="lb('handwritten/hw04.jpg')"><img src="handwritten/hw04.jpg" alt="객4 수평투사 손풀이" loading="lazy"><div class="cap">객 4번 · 수평투사 동시도달 (변별)</div></div>
+    <div class="hw-card" onclick="lb('handwritten/hw10.jpg')"><img src="handwritten/hw10.jpg" alt="객10 분류 흐름도 손풀이" loading="lazy"><div class="cap">객 10번 · 분류 흐름도 (변별)</div></div>
+    <div class="hw-card" onclick="lb('handwritten/hw12.jpg')"><img src="handwritten/hw12.jpg" alt="객12 세포소기관 손풀이" loading="lazy"><div class="cap">객 12번 · 세포소기관 표</div></div>
+    <div class="hw-card" onclick="lb('handwritten/hwS01.jpg')"><img src="handwritten/hwS01.jpg" alt="서1 자유낙하+수평투사 손풀이" loading="lazy"><div class="cap">서답형 1번 · 자유낙하+수평투사 (변별)</div></div>
+  </div>
+</section>
+
+<!-- 7. INSIGHT -->
+<section>
+  <h2 class="sec">💡 여의도고 출제 패턴 인사이트</h2>
+  <div class="insight-grid">
+    <div class="ic"><h4>📈 그래프·표 자료 해석 비중 높음</h4><p>25문항 중 11문항이 그래프·표·흐름도 자료 제시. 단순 암기보다 자료 해석 훈련이 핵심. (예: 객15 농도 그래프, 객10 분류 흐름도, 객7 신호 그래프)</p></div>
+    <div class="ic"><h4>🔗 복합 개념 변별</h4><p>변별 문항 6개 모두 단일 개념이 아닌 2~3개 개념 결합. 객4=수평투사+자유낙하, 객15=효소반응+pH+그래프, 서5=활성화에너지+기질특이성.</p></div>
+    <div class="ic"><h4>⚠️ 직관 함정 다수</h4><p>"동시에 도달=시간 같다", "수소 흡수선=수소만 존재", "적혈구도 세포벽 있다" 같은 직관 오해를 유도. 보기 ㄷ에서 가장 자주 출제.</p></div>
+    <div class="ic"><h4>📝 서답형 풀이과정 채점</h4><p>서1·서2·서5 모두 [풀이과정 서술]·[근거 포함] 명시. 답만 쓰면 부분점수 차감. 공식·과정·이유 3단 구조 필수.</p></div>
+  </div>
+</section>
+
+<!-- 8. SCORE TIERS + GRADE BOX -->
+<section>
+  <h2 class="sec">🎓 점수 구간별 의미 + 학교 공식 분할점수</h2>
+  <div class="grade-box">
+    <h4>📊 여의도고 공식 성취평가 분할점수 (통합과학1)</h4>
+    <div class="src">출처: 여의도고 가정통신문 (2026.4.21) — 이수단위 4 / 추정분할</div>
+    <div class="grade-row">
+      <div class="grade-cell"><div class="g">A</div><div class="s">78.4점↑</div></div>
+      <div class="grade-cell"><div class="g">B</div><div class="s">66.01점↑</div></div>
+      <div class="grade-cell"><div class="g">C</div><div class="s">54.87점↑</div></div>
+      <div class="grade-cell"><div class="g">D</div><div class="s">41.62점↑</div></div>
+      <div class="grade-cell"><div class="g">E</div><div class="s">19.87점↑</div></div>
+    </div>
+  </div>
+  <div class="tier">
+    <div class="tc t1"><h4>🟢 기본 개념 정복</h4><div class="score">~ 65점</div><div class="desc">하 등급 35점 + 중 등급 일부 30점. 1·2·6·7·8·11·16·17번 + 서3·서4 완벽. C(54.87) 안정 확보.</div></div>
+    <div class="tc t2"><h4>🟠 응용 정복</h4><div class="score">~ 77점</div><div class="desc">중 등급 42점 추가 정복. 3·5·9·12·13·14·18·19번 + 서1(1)·서2 추가. B(66.01) 안정.</div></div>
+    <div class="tc t3"><h4>🔴 변별 정복 (A)</h4><div class="score">78점 ↑</div><div class="desc">변별 6문항(상 22.8점) 중 4개 이상 정답. 객4·10·15·20 + 서1(2)·서5(2) 잡아야 A(78.4).</div></div>
+  </div>
+</section>
+
+<!-- 9. NEXT EXAM SCOPE -->
+<section>
+  <h2 class="sec">📚 1학기 기말고사 범위 <small>2026.6.30(화) ~ 7.6(월) · 약 9주 후</small></h2>
+  <div class="scope-list">
+    <div class="sl"><div class="ch">II-1 원소의 생성</div><div class="nm">02 지구와 생명체를 이루는 원소 생성</div></div>
+    <div class="sl"><div class="ch">II-2 자연을 구성하는 원소</div><div class="nm">02 화학결합과 물질의 성질</div></div>
+    <div class="sl"><div class="ch">II-2 자연을 구성하는 원소</div><div class="nm">03 자연의 구성물질</div></div>
+    <div class="sl"><div class="ch">II-2 자연을 구성하는 원소</div><div class="nm">04 물질의 전기적 성질과 활용</div></div>
+    <div class="sl"><div class="ch">III-1 지구시스템</div><div class="nm">01 지구시스템의 구성요소 / 02 상호작용 / 03 지권의 변화 (전부)</div></div>
+    <div class="sl"><div class="ch">III-2 역학 시스템</div><div class="nm">02 운동량과 충격량</div></div>
+    <div class="sl"><div class="ch">III-3 생명 시스템</div><div class="nm">03 세포 내 정보의 흐름</div></div>
+  </div>
+</section>
+
+<!-- 10. ROADMAP -->
+<section>
+  <h2 class="sec">🗓️ 9주 학습 로드맵 <small>2026.4.30 ~ 6.29 · 기말 직전 마무리 포함</small></h2>
+  <div class="road">
+    <div class="wk"><div class="hd"><span class="num">1주차</span><span class="date">4.30 ~ 5.6</span></div><div class="topic">중간 오답 정복 + 기말 OT</div><div class="goal">중간 변별 6문항(객4·10·15·20·서1·서5) 손풀이 완벽 이해. 기말 범위 단원 책 훑기.</div></div>
+    <div class="wk"><div class="hd"><span class="num">2주차</span><span class="date">5.7 ~ 5.13</span></div><div class="topic">II-1 지구·생명체 원소 생성</div><div class="goal">큰 별 핵융합 단계(H→He→C·O→Si→Fe), 초신성 폭발과 무거운 원소. 지구·생명체 원소 분포 비교.</div></div>
+    <div class="wk"><div class="hd"><span class="num">3주차</span><span class="date">5.14 ~ 5.20</span></div><div class="topic">II-2-02 화학결합과 물질의 성질</div><div class="goal">옥텟·이온결합·공유결합·금속결합 + 화학식 쓰기. 결합 종류별 성질(전기전도성·녹는점) 정리.</div></div>
+    <div class="wk"><div class="hd"><span class="num">4주차</span><span class="date">5.21 ~ 5.27</span></div><div class="topic">II-2-03 자연의 구성물질</div><div class="goal">규산염 사면체 골격, DNA·단백질 구성, 탄소화합물 다양성. 시각자료 해석 훈련 집중.</div></div>
+    <div class="wk"><div class="hd"><span class="num">5주차</span><span class="date">5.28 ~ 6.3</span></div><div class="topic">II-2-04 물질의 전기적 성질과 활용</div><div class="goal">도체·반도체·초전도체. 신소재(그래핀·액정·나노) 활용 사례. 디지털 정보(중간 7번) 연결.</div></div>
+    <div class="wk"><div class="hd"><span class="num">6주차</span><span class="date">6.4 ~ 6.10</span></div><div class="topic">III-1 지구시스템 (3개 소단원)</div><div class="goal">지권·수권·기권·생물권·외권 + 상호작용(탄소·물·질소순환) + 지권 변화(판구조론·지진·화산). 가장 분량 많음.</div></div>
+    <div class="wk"><div class="hd"><span class="num">7주차</span><span class="date">6.11 ~ 6.17</span></div><div class="topic">III-2-02 운동량과 충격량</div><div class="goal">운동량 보존·충격량(F·t)·충돌 안전장치. 그래프(F-t) 면적 해석 변별 출제 단골.</div></div>
+    <div class="wk"><div class="hd"><span class="num">8주차</span><span class="date">6.18 ~ 6.24</span></div><div class="topic">III-3-03 세포 내 정보의 흐름</div><div class="goal">DNA→RNA→단백질(전사·번역), 코돈표 읽기, 유전정보 발현. 변별 단골 단원이라 집중.</div></div>
+    <div class="wk"><div class="hd"><span class="num">9주차</span><span class="date">6.25 ~ 6.29</span></div><div class="topic">기말 직전 — 종합 모의·서답형 정리</div><div class="goal">7단원 통합 모의 2회 + 서답형 풀이과정 채점기준 적용 훈련. 6.30(화) 기말 시작.</div></div>
+  </div>
+</section>
+
+<!-- 11. STRATEGY -->
+<section>
+  <h2 class="sec">🚀 1학기 기말 대비 핵심 전략 4</h2>
+  <div class="strat">
+    <div class="st"><div class="ico">1</div><div class="body"><h4>그래프·표·흐름도 자료 해석</h4><p>중간 출제 11/25 = 44%가 자료 해석. 기말 III-1 지구시스템에서 그래프·도식 더 늘어남. 단원별 자료 매일 1개씩 풀이.</p></div></div>
+    <div class="st"><div class="ico">2</div><div class="body"><h4>복합 개념 연결 학습</h4><p>변별 문항 100% 복합. 단원 끝낼 때마다 "이 개념과 연결되는 다른 단원" 표 만들기. 예: 화학결합↔물질의 전기적 성질, 운동량↔충격량.</p></div></div>
+    <div class="st"><div class="ico">3</div><div class="body"><h4>보기 ㄷ 함정 의식</h4><p>중간 ㄷ 선지에 직관 함정 다수. "관측 불가능", "수소 외 없다", "더 빠르다" 같은 단정 표현 의심. 항상 반례 한 번 떠올리기.</p></div></div>
+    <div class="st"><div class="ico">4</div><div class="body"><h4>서답형 3단 구조 훈련</h4><p>① 공식·정의 명시 → ② 대입·계산 → ③ 결론 + 단위. 부분점수 받으려면 풀이과정 빠뜨리지 말기. 매주 서답형 2~3개 채점기준 맞춰 작성.</p></div></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="logo">POWERED BY</div>
+  <div class="name">최과학 과학전문학원</div>
+  <div class="btns">
+    <a class="btn home" href="http://app.choisci.com" target="_blank" rel="noopener">🏠 학원 홈페이지</a>
+    <a class="btn kakao" href="http://pf.kakao.com/_ximxdfG/chat" target="_blank" rel="noopener">💬 카톡 상담</a>
+  </div>
+  <div class="copy">© 2026 최과학 과학전문학원 · 미영쌤 기출분석 리포트</div>
+</div>
+
+</div><!-- /wrap -->
+
+<!-- FLOATING -->
+<div class="float">
+  <a class="k" href="http://pf.kakao.com/_ximxdfG/chat" target="_blank" rel="noopener" aria-label="카톡 상담">💬</a>
+  <a class="h" href="http://app.choisci.com" target="_blank" rel="noopener" aria-label="홈페이지">🏠</a>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" onclick="cl()"><button class="lb-close" onclick="cl()" aria-label="닫기">✕</button><img id="lbi" alt=""></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script>
+function lb(src){const m=document.getElementById('lb'),i=document.getElementById('lbi');i.src=src;m.classList.add('on');document.body.style.overflow='hidden'}
+function cl(){document.getElementById('lb').classList.remove('on');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')cl()});
+
+const navy='#1e3a5f',navy2='#2c5282',red='#e63946',orange='#f4a261',teal='#2a9d8f';
+const palette=['#1e3a5f','#2c5282','#3a6ea5','#5a8bbf','#f4a261','#e76f51','#2a9d8f','#264653'];
+
+new Chart(document.getElementById('unitChart'),{
+  type:'doughnut',
+  data:{
+    labels:['I-기본량 측정 (12.8)','I-신호 디지털 (3.7)','II-우주초기 원소 (11.9)','II-지구생명체 원소 (13.1)','II-원소 주기성 (15.8)','III-역학 시스템 (17.7)','III-생명 시스템 (15.7)','III-효소 (9.3)'],
+    datasets:[{data:[12.8,3.7,11.9,13.1,15.8,17.7,15.7,9.3],backgroundColor:palette,borderWidth:2,borderColor:'#fff'}]
+  },
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{font:{size:10,family:"'Noto Sans KR'"},padding:6,boxWidth:10}}}}
+});
+
+new Chart(document.getElementById('diffChart'),{
+  type:'bar',
+  data:{
+    labels:['하 (기본)','중 (응용)','상 (변별)'],
+    datasets:[{label:'점수',data:[35,42.2,22.8],backgroundColor:[teal,orange,red],borderRadius:8,borderSkipped:false}]
+  },
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y+'점'}}},scales:{y:{beginAtZero:true,max:50,ticks:{font:{family:"'Noto Sans KR'"}}},x:{ticks:{font:{family:"'Noto Sans KR'",size:12,weight:'700'}}}}}
+});
+</script>
+</body>
+</html>
