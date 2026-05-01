@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>여의도고 1학년 통합과학1 - 1학기 중간 기출분석 & 기말 대비 전략</title>
+<title>여의도고 1학년 통합과학1 - 1학기 기말 대비 전략 & 중간 기출분석</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
@@ -11,93 +11,38 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body {
-    font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
-    background: #f4f6fa;
-    color: #1a2332;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
+  body { font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif; background: #f4f6fa; color: #1a2332; line-height: 1.65; -webkit-font-smoothing: antialiased; }
   .container { max-width: 920px; margin: 0 auto; padding: 0 16px 60px; }
-
-  .cover {
-    background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
-    color: white;
-    padding: 48px 24px;
-    margin-bottom: 32px;
-    border-radius: 0 0 24px 24px;
-    box-shadow: 0 8px 24px rgba(30,58,95,0.15);
-  }
-  .cover-academy {
-    display: inline-block;
-    background: rgba(255,255,255,0.15);
-    color: #fde68a;
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 13px;
-    font-weight: 600;
-    margin-bottom: 14px;
-    border: 1px solid rgba(253,230,138,0.3);
-  }
+  .cover { background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%); color: white; padding: 48px 24px; margin-bottom: 32px; border-radius: 0 0 24px 24px; box-shadow: 0 8px 24px rgba(30,58,95,0.15); }
+  .cover-academy { display: inline-block; background: rgba(255,255,255,0.15); color: #fde68a; padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; margin-bottom: 14px; border: 1px solid rgba(253,230,138,0.3); }
   .cover-school { font-size: 13px; opacity: 0.7; letter-spacing: 2px; margin-bottom: 8px; }
   .cover-title { font-size: 28px; font-weight: 900; margin-bottom: 12px; line-height: 1.3; }
   .cover-subtitle { font-size: 15px; opacity: 0.9; font-weight: 400; }
-  .cover-meta {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin-top: 28px;
-    padding-top: 24px;
-    border-top: 1px solid rgba(255,255,255,0.2);
-  }
+  .cover-meta { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.2); }
   .meta-item { font-size: 13px; }
   .meta-label { opacity: 0.7; font-size: 12px; margin-bottom: 4px; }
   .meta-value { font-weight: 600; font-size: 15px; }
-
   section { margin-bottom: 36px; }
-  .section-title {
-    font-size: 20px;
-    font-weight: 700;
-    color: #1e3a5f;
-    margin-bottom: 16px;
-    padding-bottom: 10px;
-    border-bottom: 3px solid #1e3a5f;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .section-title .num {
-    background: #1e3a5f;
-    color: white;
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 15px;
-    font-weight: 700;
-  }
-
+  .section-title { font-size: 20px; font-weight: 700; color: #1e3a5f; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 3px solid #1e3a5f; display: flex; align-items: center; gap: 8px; }
+  .section-title .num { background: #1e3a5f; color: white; width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; }
+  .part-header { background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%); color: white; padding: 22px 24px; border-radius: 14px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(30,58,95,0.15); }
+  .part-header .part-tag { display: inline-block; background: rgba(253,230,138,0.18); color: #fde68a; border: 1px solid rgba(253,230,138,0.35); padding: 3px 12px; border-radius: 12px; font-size: 12px; font-weight: 700; margin-bottom: 8px; letter-spacing: 0.3px; }
+  .part-header.part-2 .part-tag { background: rgba(255,255,255,0.15); color: #cbd5e1; border-color: rgba(255,255,255,0.25); }
+  .part-header .part-title { font-size: 22px; font-weight: 900; margin-bottom: 4px; }
+  .part-header .part-desc { font-size: 14px; opacity: 0.92; }
   .card { background: white; border-radius: 14px; padding: 22px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 16px; }
   .card h3 { font-size: 16px; color: #1e3a5f; margin-bottom: 12px; font-weight: 700; }
   .card p { font-size: 14px; color: #3a4a5e; }
-
   .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
-  .info-item {
-    background: white; padding: 16px; border-radius: 12px;
-    border-left: 4px solid #2c5282; text-align: center;
-  }
+  .info-item { background: white; padding: 16px; border-radius: 12px; border-left: 4px solid #2c5282; text-align: center; }
   .info-item .label { font-size: 12px; color: #6a7a8e; margin-bottom: 6px; }
   .info-item .value { font-size: 22px; font-weight: 700; color: #1e3a5f; }
   .info-item .unit { font-size: 12px; color: #6a7a8e; margin-left: 2px; }
-
   .chart-row { display: grid; grid-template-columns: 1fr; gap: 16px; }
   @media (min-width: 720px) { .chart-row { grid-template-columns: 1fr 1fr; } }
   .chart-box { background: white; padding: 20px; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
   .chart-box h3 { font-size: 15px; color: #1e3a5f; margin-bottom: 12px; font-weight: 700; text-align: center; }
   .chart-canvas-wrapper { position: relative; height: 240px; }
-
   .table-wrap { background: white; border-radius: 14px; overflow-x: auto; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
   table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 640px; }
   thead { background: #1e3a5f; color: white; }
@@ -106,7 +51,6 @@
   td.left { text-align: left; }
   tbody tr:hover { background: #f8fafc; }
   tbody tr:last-child td { border-bottom: none; }
-
   .badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; color: white; min-width: 36px; }
   .badge-low { background: #2a9d8f; }
   .badge-mid { background: #f4a261; }
@@ -115,14 +59,12 @@
   .badge-unit-2 { background: #f4a261; color: white; }
   .badge-unit-3 { background: #4a6fa5; }
   .badge-unit-4 { background: #2a9d8f; }
-
   .top5-card { background: white; border-radius: 14px; padding: 18px; margin-bottom: 12px; border-left: 5px solid #e63946; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
   .top5-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 6px; }
   .top5-title { font-size: 16px; font-weight: 700; color: #1e3a5f; }
   .top5-score { font-size: 13px; background: #fee2e2; color: #991b1b; padding: 3px 10px; border-radius: 8px; font-weight: 600; }
   .top5-body { font-size: 14px; color: #3a4a5e; }
   .top5-tag { display: inline-block; background: #f1f5f9; color: #475569; padding: 2px 8px; border-radius: 6px; font-size: 12px; margin-right: 6px; margin-top: 6px; }
-
   .score-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
   @media (min-width: 600px) { .score-grid { grid-template-columns: repeat(3, 1fr); } }
   .score-tier { background: white; border-radius: 14px; padding: 22px 18px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.04); border-top: 4px solid; }
@@ -132,7 +74,6 @@
   .score-tier .tier-label { font-size: 13px; color: #6a7a8e; margin-bottom: 8px; }
   .score-tier .tier-score { font-size: 32px; font-weight: 900; color: #1e3a5f; margin-bottom: 4px; }
   .score-tier .tier-desc { font-size: 13px; color: #3a4a5e; }
-
   .grade-box { background: linear-gradient(135deg, #fff8e1 0%, #fef3c7 100%); border: 2px solid #b45309; border-radius: 14px; padding: 18px; margin-bottom: 16px; }
   .grade-box h3 { font-size: 15px; color: #b45309; font-weight: 700; text-align: center; margin-bottom: 6px; }
   .grade-box .src { font-size: 11px; color: #6a7a8e; text-align: center; margin-bottom: 14px; font-style: italic; }
@@ -140,19 +81,25 @@
   .grade-cell { background: white; border-radius: 10px; padding: 12px 4px; text-align: center; border: 1px solid #fde68a; }
   .grade-cell .g { font-size: 18px; font-weight: 900; color: #1e3a5f; }
   .grade-cell .s { font-size: 12px; font-weight: 700; color: #b45309; margin-top: 4px; }
-
   .insight { background: linear-gradient(135deg, #f8fafc 0%, #eef2f7 100%); border-left: 4px solid #2c5282; padding: 16px 18px; border-radius: 8px; margin-bottom: 12px; }
   .insight.warn { border-left-color: #e63946; background: linear-gradient(135deg, #fff5f5 0%, #fee2e2 100%); }
   .insight-title { font-size: 14px; font-weight: 700; color: #1e3a5f; margin-bottom: 6px; }
   .insight.warn .insight-title { color: #991b1b; }
   .insight-body { font-size: 14px; color: #3a4a5e; }
-
+  .admission-box { background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%); border: 2px solid #7c3aed; border-radius: 14px; padding: 22px; margin-bottom: 16px; }
+  .admission-box .ab-title { font-size: 16px; font-weight: 800; color: #5b21b6; margin-bottom: 12px; }
+  .admission-box .ab-body { font-size: 14px; color: #4c1d95; line-height: 1.7; }
+  .admission-box .ab-body b { color: #5b21b6; }
+  .admission-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 12px 0; }
+  @media (min-width: 600px) { .admission-grid { grid-template-columns: repeat(4, 1fr); } }
+  .admission-stat { background: white; padding: 12px; border-radius: 10px; text-align: center; border: 1px solid #ddd6fe; }
+  .admission-stat .as-label { font-size: 11px; color: #6d28d9; margin-bottom: 4px; font-weight: 600; }
+  .admission-stat .as-value { font-size: 18px; font-weight: 900; color: #4c1d95; }
+  .admission-stat .as-desc { font-size: 11px; color: #6d28d9; margin-top: 2px; }
   .roadmap-table th { background: #2c5282; }
   .roadmap-table td.week { font-weight: 700; color: #1e3a5f; }
-
   .highlight-box { background: #fff8e1; border: 2px solid #f4a261; border-radius: 12px; padding: 18px; margin-bottom: 16px; }
   .highlight-box .ht { font-weight: 700; color: #b85c00; margin-bottom: 6px; font-size: 15px; }
-
   .academy-footer { background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%); color: white; padding: 28px 24px; border-radius: 16px; margin-top: 40px; text-align: center; box-shadow: 0 4px 16px rgba(30,58,95,0.15); }
   .academy-footer .af-name { font-size: 20px; font-weight: 900; margin-bottom: 6px; letter-spacing: -0.5px; }
   .academy-footer .af-desc { font-size: 13px; opacity: 0.85; margin-bottom: 18px; }
@@ -161,27 +108,14 @@
   .af-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
   .af-home { background: white; color: #1e3a5f; }
   .af-kakao { background: #FEE500; color: #3C1E1E; }
-
   .floating-buttons { position: fixed; bottom: 20px; right: 20px; display: flex; flex-direction: column; gap: 10px; z-index: 100; }
   .fab { width: 54px; height: 54px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,0.25); font-size: 24px; transition: transform 0.2s; }
   .fab:hover { transform: scale(1.1); }
   .fab-kakao { background: #FEE500; }
   .fab-home { background: #1e3a5f; color: white; font-size: 22px; }
-
   footer { text-align: center; color: #8a96a8; font-size: 12px; padding: 20px 0 12px; margin-top: 16px; }
   footer b { color: #1e3a5f; }
-
-  @media (max-width: 480px) {
-    .cover-title { font-size: 22px; }
-    .section-title { font-size: 18px; }
-    .info-item .value { font-size: 18px; }
-    table { font-size: 12px; }
-    th, td { padding: 8px 6px; }
-    .grade-cell .g { font-size: 14px; }
-    .grade-cell .s { font-size: 10px; }
-  }
-
-  /* 손풀이 답지 */
+  @media (max-width: 480px) { .cover-title { font-size: 22px; } .section-title { font-size: 18px; } .info-item .value { font-size: 18px; } table { font-size: 12px; } th, td { padding: 8px 6px; } .grade-cell .g { font-size: 14px; } .grade-cell .s { font-size: 10px; } .part-header .part-title { font-size: 18px; } }
   .hw-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
   @media (min-width: 720px) { .hw-grid { grid-template-columns: 1fr 1fr; } }
   .hw-card { background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border: 2px solid #fef3c7; transition: transform 0.2s; }
@@ -192,20 +126,17 @@
   .hw-img-wrap { background: #fafafa; padding: 8px; cursor: pointer; text-align: center; }
   .hw-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 6px; }
   .hw-zoom-hint { text-align: center; font-size: 12px; color: #8a96a8; padding: 6px; background: #f8fafc; }
-
-  /* 라이트박스 */
   #lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.92); z-index: 9999; cursor: zoom-out; padding: 20px; overflow: auto; }
   #lightbox.active { display: flex; align-items: flex-start; justify-content: center; }
   #lightbox img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); }
   #lightbox .close-hint { position: fixed; top: 16px; right: 20px; color: white; font-size: 14px; background: rgba(255,255,255,0.15); padding: 8px 14px; border-radius: 20px; }
-
-  /* 목차 */
   .toc { background: white; border-radius: 14px; padding: 18px 22px; margin-bottom: 28px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
   .toc-title { font-size: 14px; font-weight: 700; color: #1e3a5f; margin-bottom: 10px; }
   .toc ol { padding-left: 22px; font-size: 14px; color: #3a4a5e; }
   .toc ol li { margin-bottom: 4px; }
   .toc ol li a { color: #2c5282; text-decoration: none; }
   .toc ol li a:hover { text-decoration: underline; }
+  .toc .toc-part { font-size: 13px; font-weight: 700; color: #1e3a5f; margin-top: 8px; margin-bottom: 4px; }
 </style>
 </head>
 <body>
@@ -214,13 +145,13 @@
   <div class="container" style="max-width: 920px; padding: 0;">
     <div class="cover-academy">최과학 과학전문학원</div>
     <div class="cover-school">YEOUIDO HIGH SCHOOL · GRADE 1 · INTEGRATED SCIENCE</div>
-    <div class="cover-title">여의도고 1학년 통합과학1<br>2026 1학기 중간 기출분석</div>
-    <div class="cover-subtitle">+ 1학기 기말고사 대비 전략 가이드</div>
+    <div class="cover-title">여의도고 1학년 통합과학1<br>2026 1학기 기말 대비 전략 가이드</div>
+    <div class="cover-subtitle">+ 1학기 중간 기출분석 (2026.4.28 시행)</div>
     <div class="cover-meta">
-      <div class="meta-item"><div class="meta-label">시행일</div><div class="meta-value">2026.4.28 (화)</div></div>
-      <div class="meta-item"><div class="meta-label">총점 / 시험시간</div><div class="meta-value">100점 / 60분</div></div>
-      <div class="meta-item"><div class="meta-label">선택형</div><div class="meta-value">20문항 · 80점</div></div>
-      <div class="meta-item"><div class="meta-label">서답형</div><div class="meta-value">5문항 · 20점</div></div>
+      <div class="meta-item"><div class="meta-label">기말 시험 일정</div><div class="meta-value">2026.6.30 (화) ~ 7.6 (월)</div></div>
+      <div class="meta-item"><div class="meta-label">학원 개강일</div><div class="meta-value">토 5.9 / 일 5.10</div></div>
+      <div class="meta-item"><div class="meta-label">학습 기간</div><div class="meta-value">총 8주</div></div>
+      <div class="meta-item"><div class="meta-label">예상 변별 단원</div><div class="meta-value" style="color:#fde68a;">운동량·충격량</div></div>
     </div>
   </div>
 </div>
@@ -229,238 +160,54 @@
 
   <div class="toc">
     <div class="toc-title">📑 목차</div>
+    <div class="toc-part">[PART 1] 1학기 기말 대비 전략</div>
     <ol>
-      <li><a href="#s1">시험 한눈에 보기</a></li>
-      <li><a href="#s2">단원별 출제 비중 & 난이도 분포</a></li>
-      <li><a href="#s3">25문항 전체 분석표</a></li>
-      <li><a href="#s4">핵심 변별 문항 TOP 6</a></li>
+      <li><a href="#s1">2028 대입 변화 — 매 학기 내신이 누적되는 구조</a></li>
+      <li><a href="#s2">1학기 기말고사 시험 범위 안내</a></li>
+      <li><a href="#s3">8주 학습 로드맵 (어려운 단원 우선)</a></li>
+      <li><a href="#s4">기말 대비 핵심 전략</a></li>
+    </ol>
+    <div class="toc-part">[PART 2] 1학기 중간 기출분석 (참고)</div>
+    <ol start="5">
+      <li><a href="#s5">시험 한눈에 보기</a></li>
+      <li><a href="#s6">단원별 출제 비중 & 난이도 분포</a></li>
+      <li><a href="#s7">25문항 전체 분석표</a></li>
+      <li><a href="#s8">핵심 변별 문항 TOP 6</a></li>
       <li><a href="#s-hw">✍️ 미영쌤 손풀이 답지 (5문항)</a></li>
-      <li><a href="#s5">여의도고 출제 패턴 인사이트</a></li>
-      <li><a href="#s6">점수 구간별 의미 + 학교 공식 분할점수</a></li>
-      <li><a href="#s7">1학기 기말고사 범위 안내</a></li>
-      <li><a href="#s8">8주 학습 로드맵</a></li>
-      <li><a href="#s9">기말 대비 핵심 전략</a></li>
+      <li><a href="#s9">여의도고 출제 패턴 인사이트</a></li>
+      <li><a href="#s10">점수 구간별 의미 + 학교 공식 분할점수</a></li>
     </ol>
   </div>
 
-  <!-- 1. 시험 한눈에 보기 -->
+  <div class="part-header">
+    <div class="part-tag">PART 1 · 1등급 전략</div>
+    <div class="part-title">🎯 1학기 기말 대비 전략</div>
+    <div class="part-desc">2028 대입 · 시험 범위 · 8주 학습 로드맵 · 기말 핵심 전략</div>
+  </div>
+
   <section id="s1">
-    <div class="section-title"><span class="num">1</span>시험 한눈에 보기</div>
-    <div class="info-grid">
-      <div class="info-item"><div class="label">총 문항 수</div><div class="value">25<span class="unit">개</span></div></div>
-      <div class="info-item"><div class="label">총점</div><div class="value">100<span class="unit">점</span></div></div>
-      <div class="info-item"><div class="label">서답형 비중</div><div class="value">20<span class="unit">%</span></div></div>
-      <div class="info-item"><div class="label">변별 문항</div><div class="value">6<span class="unit">개 · 22.8점</span></div></div>
+    <div class="section-title"><span class="num">1</span>2028 대입 변화 — 매 학기 내신이 누적되는 구조</div>
+    <div class="admission-box">
+      <div class="ab-title">🎓 현재 고1은 2029학년도 대입 — 2028 발표안 기반 변화 동일 적용</div>
+      <div class="admission-grid">
+        <div class="admission-stat"><div class="as-label">2028 수시 비중</div><div class="as-value">80.8%</div><div class="as-desc">역대 최대</div></div>
+        <div class="admission-stat"><div class="as-label">서울대 정시</div><div class="as-value">34.3%</div><div class="as-desc">−242명</div></div>
+        <div class="admission-stat"><div class="as-label">연세대 정시</div><div class="as-value">33.8%</div><div class="as-desc">−331명</div></div>
+        <div class="admission-stat"><div class="as-label">학생부 종합</div><div class="as-value">71.7%</div><div class="as-desc">+2.5%p 확대</div></div>
+      </div>
+      <div class="ab-body">
+        2028학년도(현재 고2)부터 <b>수시 비중 80.8%</b>로 역대 최대치이며, <b>서울대·연세대 정시 모집 인원이 대폭 축소</b>됩니다. <b>현재 고1은 2029학년도 대입</b>이지만 2028 발표안 기조가 그대로 이어질 것으로 예상되며, <b>내신 5등급제 첫 도입 + 통합형 수능</b>도 동일하게 적용됩니다.<br><br>
+        학생부 종합전형이 71.7%로 확대되어 <b>학교 내신·비교과 활동·서류 평가</b>가 결정 요소가 되며, 고1부터 6학기 내신이 누적되어 대입을 좌우합니다. 즉 <b>고1 1학기 기말이 대입의 첫 번째 결정 시험</b>입니다.
+      </div>
     </div>
-    <div class="card" style="margin-top: 14px;">
-      <h3>📌 한 줄 평</h3>
-      <p>여고1과 달리 <b>역학(자유낙하·수평투사) 단원이 출제</b>되어 III 시스템 비중이 42.7점으로 큽니다. 변별 문항 6개(22.8점)가 ① 수평투사 동시도달 ② 분류 흐름도 ③ 카탈레이스 그래프 ④ 흡수스펙트럼 ⑤ 서답형 자유낙하 ⑥ 효소 기질특이성 — <b>그래프·복합 개념·함정 패턴</b>이 점수를 가르는 시험입니다.</p>
+    <div class="card">
+      <h3>📌 한 줄 정리</h3>
+      <p>이과 학생의 경우 <b>2·3학년 수학·과학 심화 교과 이수 이력이 서류심사의 핵심 변별력</b>으로 부상합니다. 즉 <b>통합과학 내신 등급은 단순히 학교 성적이 아니라, 이과 진학·서류 평가의 출발점</b>이 됩니다. 1학년부터 매 시험을 대입 자료로 인식하고 임해야 합니다.</p>
     </div>
   </section>
 
-  <!-- 2. 단원별 출제 비중 & 난이도 분포 -->
   <section id="s2">
-    <div class="section-title"><span class="num">2</span>단원별 출제 비중 & 난이도 분포</div>
-    <div class="chart-row">
-      <div class="chart-box"><h3>단원별 출제 비중 (점수 기준)</h3><div class="chart-canvas-wrapper"><canvas id="unitChart"></canvas></div></div>
-      <div class="chart-box"><h3>난이도 분포 (점수 기준)</h3><div class="chart-canvas-wrapper"><canvas id="diffChart"></canvas></div></div>
-    </div>
-    <div class="card" style="margin-top: 14px;">
-      <h3>📊 비중 요약 (대단원 기준)</h3>
-      <p style="margin-bottom:6px;"><b>I 과학의 기초</b> 16.5점 / 100점 = <b style="color:#1e3a5f;">16.5%</b> (기본량+측정 12.8 / 신호·디지털 3.7)</p>
-      <p style="margin-bottom:6px;"><b>II 물질과 규칙성</b> 40.8점 / 100점 = <b style="color:#f4a261;">40.8%</b> (원소 주기성 15.8 / 지구·생명체 13.1 / 우주초기 11.9)</p>
-      <p><b>III 시스템과 상호작용</b> 42.7점 / 100점 = <b style="color:#4a6fa5;">42.7%</b> (역학 17.7 / 생명시스템 15.7 / 효소 9.3)</p>
-    </div>
-  </section>
-
-  <!-- 3. 25문항 전체 분석표 -->
-  <section id="s3">
-    <div class="section-title"><span class="num">3</span>25문항 전체 분석표</div>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>번호</th><th>대단원</th><th>핵심 개념</th><th>배점</th><th>난이도</th><th class="left">코멘트</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>1</td><td><span class="badge badge-unit-1">I 기초</span></td><td>미시·거시세계 / 규모</td><td>3.7</td><td><span class="badge badge-low">하</span></td><td class="left">교과서 도입부 직설. 거시세계 관측 가능 함정.</td></tr>
-          <tr><td>2</td><td><span class="badge badge-unit-1">I 기초</span></td><td>SI 기본량 7개</td><td>3.6</td><td><span class="badge badge-low">하</span></td><td class="left">정답 ⑤ 압력(유도량). 기본량 7가지 암기 필수.</td></tr>
-          <tr><td>3</td><td><span class="badge badge-unit-3">III 역학</span></td><td>자유낙하 v=20m/s, p-q거리 15m</td><td>4.5</td><td><span class="badge badge-mid">중</span></td><td class="left">2초 후 q점, p점은 0.5초 전. 구간 분리 계산.</td></tr>
-          <tr><td>4</td><td><span class="badge badge-unit-3">III 역학</span></td><td>수평투사 동시도달 (h, 2h)</td><td>4.2</td><td><span class="badge badge-high">상</span></td><td class="left">⚠️ B 낙하시간 √2배 → 가속도 동일(g) 함정. ㄷ선지 거름.</td></tr>
-          <tr><td>5</td><td><span class="badge badge-unit-3">III 역학</span></td><td>자유낙하 동시 가만히 놓기</td><td>4.0</td><td><span class="badge badge-mid">중</span></td><td class="left">중력 크기 5배. 가속도·시간·속도는 같음.</td></tr>
-          <tr><td>6</td><td><span class="badge badge-unit-1">I 기초</span></td><td>미세먼지 농도 단위 μg/m³</td><td>3.5</td><td><span class="badge badge-low">하</span></td><td class="left">예보(2시간 미만)·경보 기준 헷갈림 주의.</td></tr>
-          <tr><td>7</td><td><span class="badge badge-unit-1">I 기초</span></td><td>디지털·아날로그 신호</td><td>3.7</td><td><span class="badge badge-low">하</span></td><td class="left">스마트폰=디지털 처리. 정답 ③ ㄱㄷ.</td></tr>
-          <tr><td>8</td><td><span class="badge badge-unit-2">II 주기성</span></td><td>멘델레예프·모즐리·현대 주기율표</td><td>4.0</td><td><span class="badge badge-low">하</span></td><td class="left">7주기까지 존재. 멘델레예프 빈자리 함정.</td></tr>
-          <tr><td>9</td><td><span class="badge badge-unit-2">II 주기성</span></td><td>비금속·할로젠 개수 (a, b)</td><td>4.3</td><td><span class="badge badge-mid">중</span></td><td class="left">주기율표 위치 정확히 읽기. a-b 차이 계산.</td></tr>
-          <tr><td>10</td><td><span class="badge badge-unit-2">II 주기성</span></td><td>분류 흐름도 He·Li·Cl·K·Br</td><td>4.5</td><td><span class="badge badge-high">상</span></td><td class="left">⚠️ 상온 고체/2주기/원자번호 비교. ㈎ "상온 무색" 함정.</td></tr>
-          <tr><td>11</td><td><span class="badge badge-unit-4">III 생명</span></td><td>생명시스템 단위 (세포→조직→…)</td><td>3.5</td><td><span class="badge badge-low">하</span></td><td class="left">동·식물 구성단계 동일(세포→조직→기관→개체).</td></tr>
-          <tr><td>12</td><td><span class="badge badge-unit-4">III 생명</span></td><td>세포소기관 표 (라이보솜·엽록체)</td><td>4.2</td><td><span class="badge badge-mid">중</span></td><td class="left">소포체 특징 매칭으로 A·B 결정. 막 구조 함정.</td></tr>
-          <tr><td>13</td><td><span class="badge badge-unit-4">III 생명</span></td><td>세포막 구조·물질 이동 경로</td><td>3.8</td><td><span class="badge badge-mid">중</span></td><td class="left">인지질 친수/소수 + 단백질 통로. Na⁺ vs 포도당.</td></tr>
-          <tr><td>14</td><td><span class="badge badge-unit-4">III 생명</span></td><td>적혈구 삼투 (저장·등장·고장)</td><td>4.2</td><td><span class="badge badge-mid">중</span></td><td class="left">적혈구는 세포벽 없음 함정. 농도 비교 해석.</td></tr>
-          <tr><td>15</td><td><span class="badge badge-unit-4">III 효소</span></td><td>카탈레이스 농도 그래프 (ELS)</td><td>4.3</td><td><span class="badge badge-high">상</span></td><td class="left">⚠️ ⊙ㄴㄷ 정체 파악(H₂O₂·ES·자유효소) + pH III 활성↓.</td></tr>
-          <tr><td>16</td><td><span class="badge badge-unit-2">II 우주초기</span></td><td>빅뱅 사건 순서</td><td>3.9</td><td><span class="badge badge-low">하</span></td><td class="left">기본입자→양성자·중성자→He핵→원자.</td></tr>
-          <tr><td>17</td><td><span class="badge badge-unit-2">II 지구·생명체</span></td><td>태양계 형성 (성운→원반→행성)</td><td>4.1</td><td><span class="badge badge-low">하</span></td><td class="left">원시태양 1000만K, 원시지구 미행성 충돌.</td></tr>
-          <tr><td>18</td><td><span class="badge badge-unit-2">II 지구·생명체</span></td><td>지구 구성 원소 + 게성운</td><td>4.0</td><td><span class="badge badge-mid">중</span></td><td class="left">큰 별 핵융합 순서(가벼운→무거운). 게성운=초신성 잔해.</td></tr>
-          <tr><td>19</td><td><span class="badge badge-unit-2">II 우주초기</span></td><td>우주 배경복사 (가모 1948·펜지어스 1964)</td><td>4.2</td><td><span class="badge badge-mid">중</span></td><td class="left">38만년 시점·마이크로파(적외선 X)·헬륨핵 후 시작 함정.</td></tr>
-          <tr><td>20</td><td><span class="badge badge-unit-2">II 우주초기</span></td><td>A별 흡수스펙트럼 + 수소 방전관</td><td>3.8</td><td><span class="badge badge-high">상</span></td><td class="left">⚠️ 흡수선=저온기체 통과. "수소 외 없다" 비약 함정.</td></tr>
-          <tr><td>서1</td><td><span class="badge badge-unit-3">III 역학</span></td><td>자유낙하+수평투사 v, B 높이 <b>5점</b></td><td>5.0</td><td><span class="badge badge-mid">중</span><span class="badge badge-high" style="margin-left:3px;">상</span></td><td class="left">(1) v=5m/s (2) B 높이=45m. 동시 낙하시간 3초 → H=½gt²=45m.</td></tr>
-          <tr><td>서2</td><td><span class="badge badge-unit-2">II 지구·생명체</span></td><td>태양 정도 별 핵융합 순서·온도 <b>5점</b></td><td>5.0</td><td><span class="badge badge-mid">중</span></td><td class="left">수소→He(1000만K)→C·O(1억K). 순서·온도 비교 모두 서술.</td></tr>
-          <tr><td>서3</td><td><span class="badge badge-unit-1">I 기초</span></td><td>에탄올 밀도 - 영점/보고서 <b>2점</b></td><td>2.0</td><td><span class="badge badge-low">하</span></td><td class="left">(1) 영점 미실시→빈 실린더 무게 포함 (2) 가까운 눈금 → 그 아래 눈금.</td></tr>
-          <tr><td>서4</td><td><span class="badge badge-unit-2">II 주기성</span></td><td>알칼리금속 보관 - 물 반응·보관법 <b>3점</b></td><td>3.0</td><td><span class="badge badge-low">하</span></td><td class="left">(1) H₂ 발생·염기성 (2) 석유(등유) 속에 보관(공기·물 차단).</td></tr>
-          <tr><td>서5</td><td><span class="badge badge-unit-4">III 효소</span></td><td>효소 X 활성·기질특이성 <b>5점</b></td><td>5.0</td><td><span class="badge badge-mid">중</span><span class="badge badge-high" style="margin-left:3px;">상</span></td><td class="left">(1) 활성화에너지↓ 반응속도↑ (2) 활성부위 A 입체구조 일치 기질만 결합.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- 4. 핵심 변별 문항 TOP 6 -->
-  <section id="s4">
-    <div class="section-title"><span class="num">4</span>핵심 변별 문항 TOP 6</div>
-
-    <div class="top5-card">
-      <div class="top5-header"><div class="top5-title">4번 · 수평투사 동시도달 (높이 h, 2h)</div><div class="top5-score">4.2점 · 상</div></div>
-      <div class="top5-body">A·B 동시 P점 도달 → 낙하시간 같다는 직관 함정. 실제로 <b>2h 높이의 B는 √2배 시간</b> 걸림. 가속도 동일(g)이지만 시간 다름. ㄷ선지 "가속도 B가 A보다 크다" 거를 수 있어야 함.</div>
-      <div><span class="top5-tag">수평투사</span><span class="top5-tag">자유낙하</span><span class="top5-tag">동시도달함정</span></div>
-    </div>
-
-    <div class="top5-card">
-      <div class="top5-header"><div class="top5-title">10번 · 분류 흐름도 He·Li·Cl·K·Br</div><div class="top5-score">4.5점 · 상</div></div>
-      <div class="top5-body">상온 고체 분류 → 2주기 원소 판단 → 원자번호 비교. ⓒ·ⓓ 중 원자번호 큰 것이 Br(35)이고 K(19)가 작아 <b>ⓓ=K</b>. 기준 ㈎ "상온 무색"은 모든 원소에 부적절(⑤ ㄱㄴㄷ 답 X).</div>
-      <div><span class="top5-tag">분류흐름도</span><span class="top5-tag">상온고체</span><span class="top5-tag">2주기</span></div>
-    </div>
-
-    <div class="top5-card">
-      <div class="top5-header"><div class="top5-title">15번 · 카탈레이스 농도 그래프</div><div class="top5-score">4.3점 · 상</div></div>
-      <div class="top5-body"><b>ㄱ=H₂O₂(감소) / ㄴ=ES복합체 / ㄷ=자유 효소</b>. t₁이 t₂보다 [ES] 높아 반응속도 큼. III번 NaOH 첨가 → pH 부적절 → 활성↓. 그래프 직접 정체 파악이 핵심.</div>
-      <div><span class="top5-tag">효소그래프</span><span class="top5-tag">ES복합체</span><span class="top5-tag">pH활성</span></div>
-    </div>
-
-    <div class="top5-card">
-      <div class="top5-header"><div class="top5-title">20번 · A별 흡수스펙트럼 + 수소 방전관</div><div class="top5-score">3.8점 · 상</div></div>
-      <div class="top5-body">(가) 검은 흡수선 ↔ 수소 흡수선 위치 일치 = 수소 존재. 단 "수소 외 다른 원소 없다"는 <b>비약</b> (다른 원소 흡수선 가능). (나)는 광원→저온기체 통과가 아닌 방전관 방출 스펙트럼.</div>
-      <div><span class="top5-tag">흡수스펙트럼</span><span class="top5-tag">방출스펙트럼</span><span class="top5-tag">수소</span></div>
-    </div>
-
-    <div class="top5-card">
-      <div class="top5-header"><div class="top5-title">서답형 1 (2) · B가 던져진 높이</div><div class="top5-score">3점 · 상</div></div>
-      <div class="top5-body">A 자유낙하 시간 3초 → A 낙하거리 H_A=½·10·9=45m. B도 동시 도달이므로 <b>H_B=45m</b>. 풀이과정에 H=½gt² 공식 명시 + t=3s 근거 서술 필수. 풀이과정 빠뜨리면 부분점수만.</div>
-      <div><span class="top5-tag">자유낙하</span><span class="top5-tag">서답형풀이과정</span></div>
-    </div>
-
-    <div class="top5-card">
-      <div class="top5-header"><div class="top5-title">서답형 5 (2) · 효소 기질특이성 + 활성부위 A</div><div class="top5-score">3점 · 상</div></div>
-      <div class="top5-body">라이페이스가 지방만 분해, 녹말 못 함 = <b>기질특이성</b>. (가) 효소X 활성부위 A 입체구조와 일치하는 기질만 결합. <b>A 명시 필수</b> + 보기의 "라이페이스" 사례 연결 서술.</div>
-      <div><span class="top5-tag">기질특이성</span><span class="top5-tag">활성부위</span><span class="top5-tag">서술조건</span></div>
-    </div>
-  </section>
-
-  <!-- 5. 미영쌤 손풀이 답지 -->
-  <section id="s-hw">
-    <div class="section-title"><span class="num" style="background:#b45309;">✍</span>미영쌤 손풀이 답지 (5문항)</div>
-    <div class="card" style="margin-bottom:14px; background:#fffbeb; border-left:4px solid #f59e0b;">
-      <p><b>최과학 과학전문학원 수업·직보</b>에서 다룬 핵심 5개 문항의 미영쌤 풀이 노트입니다. <b>사진을 클릭하면 크게 볼 수 있어요.</b> 변별 문항(객4·객10·서답형 1) 위주로 구성 — 풀이 흐름을 보면서 같은 유형이 기말에 나왔을 때 어떻게 접근해야 하는지 익히세요.</p>
-    </div>
-
-    <div class="hw-grid">
-      <div class="hw-card">
-        <div class="hw-header"><span class="hw-num">3번</span><span class="hw-topic">자유낙하 v=20m/s · 4.5점</span></div>
-        <div class="hw-img-wrap" onclick="openLightbox('handwritten/hw03.jpg')"><img src="handwritten/hw03.jpg" alt="3번 손풀이" loading="lazy"></div>
-        <div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div>
-      </div>
-      <div class="hw-card">
-        <div class="hw-header"><span class="hw-num">4번</span><span class="hw-topic">수평투사 동시도달 (변별) · 4.2점</span></div>
-        <div class="hw-img-wrap" onclick="openLightbox('handwritten/hw04.jpg')"><img src="handwritten/hw04.jpg" alt="4번 손풀이" loading="lazy"></div>
-        <div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div>
-      </div>
-      <div class="hw-card">
-        <div class="hw-header"><span class="hw-num">10번</span><span class="hw-topic">분류 흐름도 (변별) · 4.5점</span></div>
-        <div class="hw-img-wrap" onclick="openLightbox('handwritten/hw10.jpg')"><img src="handwritten/hw10.jpg" alt="10번 손풀이" loading="lazy"></div>
-        <div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div>
-      </div>
-      <div class="hw-card">
-        <div class="hw-header"><span class="hw-num">12번</span><span class="hw-topic">세포소기관 표 · 4.2점</span></div>
-        <div class="hw-img-wrap" onclick="openLightbox('handwritten/hw12.jpg')"><img src="handwritten/hw12.jpg" alt="12번 손풀이" loading="lazy"></div>
-        <div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div>
-      </div>
-      <div class="hw-card">
-        <div class="hw-header"><span class="hw-num">서답형 1</span><span class="hw-topic">자유낙하+수평투사 (변별) · 5점</span></div>
-        <div class="hw-img-wrap" onclick="openLightbox('handwritten/hwS01.jpg')"><img src="handwritten/hwS01.jpg" alt="서답형1 손풀이" loading="lazy"></div>
-        <div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. 출제 패턴 인사이트 -->
-  <section id="s5">
-    <div class="section-title"><span class="num">5</span>여의도고 출제 패턴 인사이트</div>
-
-    <div class="insight">
-      <div class="insight-title">① 그래프·표·흐름도 자료 해석 비중 높음</div>
-      <div class="insight-body">25문항 중 <b>11문항이 그래프·표·흐름도</b> 자료 제시. 단순 암기보다 자료 해석 훈련이 핵심. (예: 객15 농도 그래프, 객10 분류 흐름도, 객7 신호 그래프, 객12 세포소기관 표, 서5 효소 그림+에너지 그래프)</div>
-    </div>
-
-    <div class="insight">
-      <div class="insight-title">② 복합 개념 변별 — 단일 개념으로는 안 풀림</div>
-      <div class="insight-body">변별 문항 6개 모두 단일 개념이 아닌 2~3개 결합. 객4=수평투사+자유낙하+가속도, 객15=효소반응+pH+그래프, 서5=활성화에너지+기질특이성+활성부위. <b>단원 끝낼 때마다 "연결되는 다른 단원"</b>을 의식해야 함.</div>
-    </div>
-
-    <div class="insight warn">
-      <div class="insight-title">⚠️ ③ 직관 함정 다수 — 보기 ㄷ 주의</div>
-      <div class="insight-body">"동시에 도달=시간 같다"(객4), "수소 흡수선=수소만 존재"(객20), "거시세계 관측 불가"(객1), "적혈구도 세포벽 있다"(객14) 같은 직관 오해 유도. 보기 ㄷ에서 가장 자주 출제. <b>"항상·반드시·모두" 같은 단정 표현</b>은 의심하고 반례 한 번 떠올리기.</div>
-    </div>
-
-    <div class="insight warn">
-      <div class="insight-title">⚠️ ④ 서답형 풀이과정 채점 — 답만 맞으면 안 됨</div>
-      <div class="insight-body">서1·서2·서5 모두 [풀이과정 서술]·[근거 포함] 명시. 답만 쓰면 <b>부분점수 차감</b>. 공식·과정·이유 3단 구조 필수. 특히 서1(2) "B 높이"는 H=½gt² + t=3s 근거 모두 적어야 만점.</div>
-    </div>
-
-    <div class="insight">
-      <div class="insight-title">⑤ 보기 조건·서술 조건 정확히 따르기</div>
-      <div class="insight-body">서2 "각 반응이 일어나는 상대적 온도 비교 포함", 서5(1) "(나)의 ⊙·⊕ 중 하나 선택 + 명칭 포함 + 속도 개념", 서5(2) "A를 포함하여 설명" 등 <b>구체적 조건</b>이 붙음. 조건 누락 시 만점 불가. 서술형 문제는 조건 동그라미 치고 시작.</div>
-    </div>
-  </section>
-
-  <!-- 7. 점수 구간별 의미 + 학교 공식 분할점수 -->
-  <section id="s6">
-    <div class="section-title"><span class="num">6</span>점수 구간별 의미 + 학교 공식 분할점수</div>
-
-    <div class="grade-box">
-      <h3>📊 여의도고 공식 성취평가 분할점수 (통합과학1)</h3>
-      <div class="src">출처: 여의도고등학교 가정통신문 (2026.4.21) — 이수단위 4 / 추정분할</div>
-      <div class="grade-row">
-        <div class="grade-cell"><div class="g">A</div><div class="s">78.4점↑</div></div>
-        <div class="grade-cell"><div class="g">B</div><div class="s">66.01점↑</div></div>
-        <div class="grade-cell"><div class="g">C</div><div class="s">54.87점↑</div></div>
-        <div class="grade-cell"><div class="g">D</div><div class="s">41.62점↑</div></div>
-        <div class="grade-cell"><div class="g">E</div><div class="s">19.87점↑</div></div>
-      </div>
-    </div>
-
-    <div class="score-grid">
-      <div class="score-tier tier-low">
-        <div class="tier-label">기본 개념 충실 시</div>
-        <div class="tier-score">~ 65점</div>
-        <div class="tier-desc">하 등급 35점 + 중 일부 정복으로 C(54.87)·B(66.01) 진입권</div>
-      </div>
-      <div class="score-tier tier-mid">
-        <div class="tier-label">응용까지 풀어낼 시</div>
-        <div class="tier-score">~ 77점</div>
-        <div class="tier-desc">중 등급 42.2점 모두 정복 + 자료해석 능숙 → B(66.01) 안정</div>
-      </div>
-      <div class="score-tier tier-high">
-        <div class="tier-label">변별 정복 시 (A)</div>
-        <div class="tier-score">78점+</div>
-        <div class="tier-desc">변별 6문항(상 22.8점) 중 4개 이상 → A(78.4) 진입</div>
-      </div>
-    </div>
-
-    <div class="card" style="margin-top: 14px;">
-      <p>📌 <b>난이도별 점수 분포</b> — 하 35점 / 중 42.2점 / 상 22.8점. 즉 <b>중 등급(자료해석·복합 개념)을 얼마나 잡느냐가 핵심</b>입니다. 변별(상) 영역은 수평투사·분류흐름도·카탈레이스·흡수스펙트럼·서답형 풀이과정 — 이 5가지 패턴을 별도 훈련해야 도전 가능.</p>
-    </div>
-  </section>
-
-  <!-- 8. 1학기 기말고사 범위 안내 -->
-  <section id="s7">
-    <div class="section-title"><span class="num">7</span>1학기 기말고사 범위 안내</div>
+    <div class="section-title"><span class="num">2</span>1학기 기말고사 시험 범위 안내</div>
     <div class="info-grid">
       <div class="info-item"><div class="label">여의도고 기말</div><div class="value" style="font-size:16px;">6.30 ~ 7.6</div></div>
       <div class="info-item"><div class="label">학원 개강일</div><div class="value" style="font-size:14px;">토 5.9 / 일 5.10</div></div>
@@ -504,9 +251,8 @@
     </div>
   </section>
 
-  <!-- 9. 8주 학습 로드맵 -->
-  <section id="s8">
-    <div class="section-title"><span class="num">8</span>8주 학습 로드맵 <span style="font-size:13px; color:#6a7a8e; font-weight:500; margin-left:6px;">(어려운 단원 우선 전략)</span></div>
+  <section id="s3">
+    <div class="section-title"><span class="num">3</span>8주 학습 로드맵 <span style="font-size:13px; color:#6a7a8e; font-weight:500; margin-left:6px;">(어려운 단원 우선 전략)</span></div>
 
     <div class="card" style="background:linear-gradient(135deg,#fff8e1 0%,#fef3c7 100%); border:2px solid #b45309; margin-bottom:14px;">
       <h3 style="color:#b45309;">🏫 최과학 학원 수업 안내 (남고1 — 토요반·일요반 운영)</h3>
@@ -525,9 +271,7 @@
 
     <div class="table-wrap">
       <table class="roadmap-table">
-        <thead>
-          <tr><th>주차</th><th>토요반<br><span style="font-size:11px; opacity:0.85;">12~3PM</span></th><th>일요반<br><span style="font-size:11px; opacity:0.85;">6~9PM</span></th><th class="left">학습 내용</th><th class="left">핵심 포인트</th></tr>
-        </thead>
+        <thead><tr><th>주차</th><th>토요반<br><span style="font-size:11px; opacity:0.85;">12~3PM</span></th><th>일요반<br><span style="font-size:11px; opacity:0.85;">6~9PM</span></th><th class="left">학습 내용</th><th class="left">핵심 포인트</th></tr></thead>
         <tbody>
           <tr><td class="week" style="color:#e63946;">1주</td><td>5/9 (토)</td><td>5/10 (일)</td><td class="left"><b style="color:#e63946;">III-2-02 운동량과 충격량 ⚠️</b><br><span style="font-size:11px; color:#991b1b;">★ 개강 — 변별 핵심 단원</span></td><td class="left">운동량 보존(p=mv·합 일정), 충격량(F·t=Δp). F-t 그래프 면적. 중간 자유낙하 연장 + 안전장치 응용.</td></tr>
           <tr><td class="week" style="color:#f4a261;">2주</td><td>5/16 (토)</td><td>5/17 (일)</td><td class="left"><b style="color:#b85c00;">II-2-02 화학결합과 물질의 성질</b><br><span style="font-size:11px; color:#6a7a8e;">★ 두 번째로 어려운 단원</span></td><td class="left">옥텟 규칙 → 이온결합(NaCl)·공유결합(H₂O)·금속결합. 결합 종류별 전기전도성·녹는점 표 정리.</td></tr>
@@ -553,9 +297,8 @@
     </div>
   </section>
 
-  <!-- 10. 기말 대비 핵심 전략 -->
-  <section id="s9">
-    <div class="section-title"><span class="num">9</span>기말 대비 핵심 전략</div>
+  <section id="s4">
+    <div class="section-title"><span class="num">4</span>기말 대비 핵심 전략</div>
 
     <div class="card">
       <h3>🎯 학습 우선순위 (기말 예상 비중)</h3>
@@ -591,9 +334,159 @@
     </div>
   </section>
 
+  <div class="part-header part-2" style="margin-top:48px;">
+    <div class="part-tag">PART 2 · 참고 자료</div>
+    <div class="part-title">📊 1학기 중간 기출분석</div>
+    <div class="part-desc">2026.4.28 시행 · 학교 출제 패턴 객관 분석</div>
+  </div>
+
+  <section id="s5">
+    <div class="section-title"><span class="num">5</span>시험 한눈에 보기</div>
+    <div class="info-grid">
+      <div class="info-item"><div class="label">총 문항 수</div><div class="value">25<span class="unit">개</span></div></div>
+      <div class="info-item"><div class="label">총점</div><div class="value">100<span class="unit">점</span></div></div>
+      <div class="info-item"><div class="label">서답형 비중</div><div class="value">20<span class="unit">%</span></div></div>
+      <div class="info-item"><div class="label">변별 문항</div><div class="value">6<span class="unit">개 · 22.8점</span></div></div>
+    </div>
+    <div class="card" style="margin-top: 14px;">
+      <h3>📌 한 줄 평</h3>
+      <p>여고1과 달리 <b>역학(자유낙하·수평투사) 단원이 출제</b>되어 III 시스템 비중이 42.7점으로 큽니다. 변별 문항 6개(22.8점)가 ① 수평투사 동시도달 ② 분류 흐름도 ③ 카탈레이스 그래프 ④ 흡수스펙트럼 ⑤ 서답형 자유낙하 ⑥ 효소 기질특이성 — <b>그래프·복합 개념·함정 패턴</b>이 점수를 가르는 시험입니다.</p>
+    </div>
+  </section>
+
+  <section id="s6">
+    <div class="section-title"><span class="num">6</span>단원별 출제 비중 & 난이도 분포</div>
+    <div class="chart-row">
+      <div class="chart-box"><h3>단원별 출제 비중 (점수 기준)</h3><div class="chart-canvas-wrapper"><canvas id="unitChart"></canvas></div></div>
+      <div class="chart-box"><h3>난이도 분포 (점수 기준)</h3><div class="chart-canvas-wrapper"><canvas id="diffChart"></canvas></div></div>
+    </div>
+    <div class="card" style="margin-top: 14px;">
+      <h3>📊 비중 요약 (대단원 기준)</h3>
+      <p style="margin-bottom:6px;"><b>I 과학의 기초</b> 16.5점 / 100점 = <b style="color:#1e3a5f;">16.5%</b> (기본량+측정 12.8 / 신호·디지털 3.7)</p>
+      <p style="margin-bottom:6px;"><b>II 물질과 규칙성</b> 40.8점 / 100점 = <b style="color:#f4a261;">40.8%</b> (원소 주기성 15.8 / 지구·생명체 13.1 / 우주초기 11.9)</p>
+      <p><b>III 시스템과 상호작용</b> 42.7점 / 100점 = <b style="color:#4a6fa5;">42.7%</b> (역학 17.7 / 생명시스템 15.7 / 효소 9.3)</p>
+    </div>
+  </section>
+
+  <section id="s7">
+    <div class="section-title"><span class="num">7</span>25문항 전체 분석표</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>번호</th><th>대단원</th><th>핵심 개념</th><th>배점</th><th>난이도</th><th class="left">코멘트</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><span class="badge badge-unit-1">I 기초</span></td><td>미시·거시세계 / 규모</td><td>3.7</td><td><span class="badge badge-low">하</span></td><td class="left">교과서 도입부 직설. 거시세계 관측 가능 함정.</td></tr>
+          <tr><td>2</td><td><span class="badge badge-unit-1">I 기초</span></td><td>SI 기본량 7개</td><td>3.6</td><td><span class="badge badge-low">하</span></td><td class="left">정답 ⑤ 압력(유도량). 기본량 7가지 암기 필수.</td></tr>
+          <tr><td>3</td><td><span class="badge badge-unit-3">III 역학</span></td><td>자유낙하 v=20m/s, p-q거리 15m</td><td>4.5</td><td><span class="badge badge-mid">중</span></td><td class="left">2초 후 q점, p점은 0.5초 전. 구간 분리 계산.</td></tr>
+          <tr><td>4</td><td><span class="badge badge-unit-3">III 역학</span></td><td>수평투사 동시도달 (h, 2h)</td><td>4.2</td><td><span class="badge badge-high">상</span></td><td class="left">⚠️ B 낙하시간 √2배 → 가속도 동일(g) 함정. ㄷ선지 거름.</td></tr>
+          <tr><td>5</td><td><span class="badge badge-unit-3">III 역학</span></td><td>자유낙하 동시 가만히 놓기</td><td>4.0</td><td><span class="badge badge-mid">중</span></td><td class="left">중력 크기 5배. 가속도·시간·속도는 같음.</td></tr>
+          <tr><td>6</td><td><span class="badge badge-unit-1">I 기초</span></td><td>미세먼지 농도 단위 μg/m³</td><td>3.5</td><td><span class="badge badge-low">하</span></td><td class="left">예보(2시간 미만)·경보 기준 헷갈림 주의.</td></tr>
+          <tr><td>7</td><td><span class="badge badge-unit-1">I 기초</span></td><td>디지털·아날로그 신호</td><td>3.7</td><td><span class="badge badge-low">하</span></td><td class="left">스마트폰=디지털 처리. 정답 ③ ㄱㄷ.</td></tr>
+          <tr><td>8</td><td><span class="badge badge-unit-2">II 주기성</span></td><td>멘델레예프·모즐리·현대 주기율표</td><td>4.0</td><td><span class="badge badge-low">하</span></td><td class="left">7주기까지 존재. 멘델레예프 빈자리 함정.</td></tr>
+          <tr><td>9</td><td><span class="badge badge-unit-2">II 주기성</span></td><td>비금속·할로젠 개수 (a, b)</td><td>4.3</td><td><span class="badge badge-mid">중</span></td><td class="left">주기율표 위치 정확히 읽기. a-b 차이 계산.</td></tr>
+          <tr><td>10</td><td><span class="badge badge-unit-2">II 주기성</span></td><td>분류 흐름도 He·Li·Cl·K·Br</td><td>4.5</td><td><span class="badge badge-high">상</span></td><td class="left">⚠️ 상온 고체/2주기/원자번호 비교. ㈎ "상온 무색" 함정.</td></tr>
+          <tr><td>11</td><td><span class="badge badge-unit-4">III 생명</span></td><td>생명시스템 단위 (세포→조직→…)</td><td>3.5</td><td><span class="badge badge-low">하</span></td><td class="left">동·식물 구성단계 동일(세포→조직→기관→개체).</td></tr>
+          <tr><td>12</td><td><span class="badge badge-unit-4">III 생명</span></td><td>세포소기관 표 (라이보솜·엽록체)</td><td>4.2</td><td><span class="badge badge-mid">중</span></td><td class="left">소포체 특징 매칭으로 A·B 결정. 막 구조 함정.</td></tr>
+          <tr><td>13</td><td><span class="badge badge-unit-4">III 생명</span></td><td>세포막 구조·물질 이동 경로</td><td>3.8</td><td><span class="badge badge-mid">중</span></td><td class="left">인지질 친수/소수 + 단백질 통로. Na⁺ vs 포도당.</td></tr>
+          <tr><td>14</td><td><span class="badge badge-unit-4">III 생명</span></td><td>적혈구 삼투 (저장·등장·고장)</td><td>4.2</td><td><span class="badge badge-mid">중</span></td><td class="left">적혈구는 세포벽 없음 함정. 농도 비교 해석.</td></tr>
+          <tr><td>15</td><td><span class="badge badge-unit-4">III 효소</span></td><td>카탈레이스 농도 그래프 (ELS)</td><td>4.3</td><td><span class="badge badge-high">상</span></td><td class="left">⚠️ ⊙ㄴㄷ 정체 파악(H₂O₂·ES·자유효소) + pH III 활성↓.</td></tr>
+          <tr><td>16</td><td><span class="badge badge-unit-2">II 우주초기</span></td><td>빅뱅 사건 순서</td><td>3.9</td><td><span class="badge badge-low">하</span></td><td class="left">기본입자→양성자·중성자→He핵→원자.</td></tr>
+          <tr><td>17</td><td><span class="badge badge-unit-2">II 지구·생명체</span></td><td>태양계 형성 (성운→원반→행성)</td><td>4.1</td><td><span class="badge badge-low">하</span></td><td class="left">원시태양 1000만K, 원시지구 미행성 충돌.</td></tr>
+          <tr><td>18</td><td><span class="badge badge-unit-2">II 지구·생명체</span></td><td>지구 구성 원소 + 게성운</td><td>4.0</td><td><span class="badge badge-mid">중</span></td><td class="left">큰 별 핵융합 순서(가벼운→무거운). 게성운=초신성 잔해.</td></tr>
+          <tr><td>19</td><td><span class="badge badge-unit-2">II 우주초기</span></td><td>우주 배경복사 (가모 1948·펜지어스 1964)</td><td>4.2</td><td><span class="badge badge-mid">중</span></td><td class="left">38만년 시점·마이크로파(적외선 X)·헬륨핵 후 시작 함정.</td></tr>
+          <tr><td>20</td><td><span class="badge badge-unit-2">II 우주초기</span></td><td>A별 흡수스펙트럼 + 수소 방전관</td><td>3.8</td><td><span class="badge badge-high">상</span></td><td class="left">⚠️ 흡수선=저온기체 통과. "수소 외 없다" 비약 함정.</td></tr>
+          <tr><td>서1</td><td><span class="badge badge-unit-3">III 역학</span></td><td>자유낙하+수평투사 v, B 높이 <b>5점</b></td><td>5.0</td><td><span class="badge badge-mid">중</span><span class="badge badge-high" style="margin-left:3px;">상</span></td><td class="left">(1) v=5m/s (2) B 높이=45m. 동시 낙하시간 3초 → H=½gt²=45m.</td></tr>
+          <tr><td>서2</td><td><span class="badge badge-unit-2">II 지구·생명체</span></td><td>태양 정도 별 핵융합 순서·온도 <b>5점</b></td><td>5.0</td><td><span class="badge badge-mid">중</span></td><td class="left">수소→He(1000만K)→C·O(1억K). 순서·온도 비교 모두 서술.</td></tr>
+          <tr><td>서3</td><td><span class="badge badge-unit-1">I 기초</span></td><td>에탄올 밀도 - 영점/보고서 <b>2점</b></td><td>2.0</td><td><span class="badge badge-low">하</span></td><td class="left">(1) 영점 미실시→빈 실린더 무게 포함 (2) 가까운 눈금 → 그 아래 눈금.</td></tr>
+          <tr><td>서4</td><td><span class="badge badge-unit-2">II 주기성</span></td><td>알칼리금속 보관 - 물 반응·보관법 <b>3점</b></td><td>3.0</td><td><span class="badge badge-low">하</span></td><td class="left">(1) H₂ 발생·염기성 (2) 석유(등유) 속에 보관(공기·물 차단).</td></tr>
+          <tr><td>서5</td><td><span class="badge badge-unit-4">III 효소</span></td><td>효소 X 활성·기질특이성 <b>5점</b></td><td>5.0</td><td><span class="badge badge-mid">중</span><span class="badge badge-high" style="margin-left:3px;">상</span></td><td class="left">(1) 활성화에너지↓ 반응속도↑ (2) 활성부위 A 입체구조 일치 기질만 결합.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s8">
+    <div class="section-title"><span class="num">8</span>핵심 변별 문항 TOP 6</div>
+    <div class="top5-card">
+      <div class="top5-header"><div class="top5-title">4번 · 수평투사 동시도달 (높이 h, 2h)</div><div class="top5-score">4.2점 · 상</div></div>
+      <div class="top5-body">A·B 동시 P점 도달 → 낙하시간 같다는 직관 함정. 실제로 <b>2h 높이의 B는 √2배 시간</b> 걸림. 가속도 동일(g)이지만 시간 다름. ㄷ선지 "가속도 B가 A보다 크다" 거를 수 있어야 함.</div>
+      <div><span class="top5-tag">수평투사</span><span class="top5-tag">자유낙하</span><span class="top5-tag">동시도달함정</span></div>
+    </div>
+    <div class="top5-card">
+      <div class="top5-header"><div class="top5-title">10번 · 분류 흐름도 He·Li·Cl·K·Br</div><div class="top5-score">4.5점 · 상</div></div>
+      <div class="top5-body">상온 고체 분류 → 2주기 원소 판단 → 원자번호 비교. ⓒ·ⓓ 중 원자번호 큰 것이 Br(35)이고 K(19)가 작아 <b>ⓓ=K</b>. 기준 ㈎ "상온 무색"은 모든 원소에 부적절(⑤ ㄱㄴㄷ 답 X).</div>
+      <div><span class="top5-tag">분류흐름도</span><span class="top5-tag">상온고체</span><span class="top5-tag">2주기</span></div>
+    </div>
+    <div class="top5-card">
+      <div class="top5-header"><div class="top5-title">15번 · 카탈레이스 농도 그래프</div><div class="top5-score">4.3점 · 상</div></div>
+      <div class="top5-body"><b>ㄱ=H₂O₂(감소) / ㄴ=ES복합체 / ㄷ=자유 효소</b>. t₁이 t₂보다 [ES] 높아 반응속도 큼. III번 NaOH 첨가 → pH 부적절 → 활성↓. 그래프 직접 정체 파악이 핵심.</div>
+      <div><span class="top5-tag">효소그래프</span><span class="top5-tag">ES복합체</span><span class="top5-tag">pH활성</span></div>
+    </div>
+    <div class="top5-card">
+      <div class="top5-header"><div class="top5-title">20번 · A별 흡수스펙트럼 + 수소 방전관</div><div class="top5-score">3.8점 · 상</div></div>
+      <div class="top5-body">(가) 검은 흡수선 ↔ 수소 흡수선 위치 일치 = 수소 존재. 단 "수소 외 다른 원소 없다"는 <b>비약</b> (다른 원소 흡수선 가능). (나)는 광원→저온기체 통과가 아닌 방전관 방출 스펙트럼.</div>
+      <div><span class="top5-tag">흡수스펙트럼</span><span class="top5-tag">방출스펙트럼</span><span class="top5-tag">수소</span></div>
+    </div>
+    <div class="top5-card">
+      <div class="top5-header"><div class="top5-title">서답형 1 (2) · B가 던져진 높이</div><div class="top5-score">3점 · 상</div></div>
+      <div class="top5-body">A 자유낙하 시간 3초 → A 낙하거리 H_A=½·10·9=45m. B도 동시 도달이므로 <b>H_B=45m</b>. 풀이과정에 H=½gt² 공식 명시 + t=3s 근거 서술 필수. 풀이과정 빠뜨리면 부분점수만.</div>
+      <div><span class="top5-tag">자유낙하</span><span class="top5-tag">서답형풀이과정</span></div>
+    </div>
+    <div class="top5-card">
+      <div class="top5-header"><div class="top5-title">서답형 5 (2) · 효소 기질특이성 + 활성부위 A</div><div class="top5-score">3점 · 상</div></div>
+      <div class="top5-body">라이페이스가 지방만 분해, 녹말 못 함 = <b>기질특이성</b>. (가) 효소X 활성부위 A 입체구조와 일치하는 기질만 결합. <b>A 명시 필수</b> + 보기의 "라이페이스" 사례 연결 서술.</div>
+      <div><span class="top5-tag">기질특이성</span><span class="top5-tag">활성부위</span><span class="top5-tag">서술조건</span></div>
+    </div>
+  </section>
+
+  <section id="s-hw">
+    <div class="section-title"><span class="num" style="background:#b45309;">✍</span>미영쌤 손풀이 답지 (5문항)</div>
+    <div class="card" style="margin-bottom:14px; background:#fffbeb; border-left:4px solid #f59e0b;">
+      <p><b>최과학 과학전문학원 수업·직보</b>에서 다룬 핵심 5개 문항의 미영쌤 풀이 노트입니다. <b>사진을 클릭하면 크게 볼 수 있어요.</b></p>
+    </div>
+    <div class="hw-grid">
+      <div class="hw-card"><div class="hw-header"><span class="hw-num">3번</span><span class="hw-topic">자유낙하 v=20m/s · 4.5점</span></div><div class="hw-img-wrap" onclick="openLightbox('handwritten/hw03.jpg')"><img src="handwritten/hw03.jpg" alt="3번 손풀이" loading="lazy"></div><div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div></div>
+      <div class="hw-card"><div class="hw-header"><span class="hw-num">4번</span><span class="hw-topic">수평투사 동시도달 (변별) · 4.2점</span></div><div class="hw-img-wrap" onclick="openLightbox('handwritten/hw04.jpg')"><img src="handwritten/hw04.jpg" alt="4번 손풀이" loading="lazy"></div><div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div></div>
+      <div class="hw-card"><div class="hw-header"><span class="hw-num">10번</span><span class="hw-topic">분류 흐름도 (변별) · 4.5점</span></div><div class="hw-img-wrap" onclick="openLightbox('handwritten/hw10.jpg')"><img src="handwritten/hw10.jpg" alt="10번 손풀이" loading="lazy"></div><div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div></div>
+      <div class="hw-card"><div class="hw-header"><span class="hw-num">12번</span><span class="hw-topic">세포소기관 표 · 4.2점</span></div><div class="hw-img-wrap" onclick="openLightbox('handwritten/hw12.jpg')"><img src="handwritten/hw12.jpg" alt="12번 손풀이" loading="lazy"></div><div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div></div>
+      <div class="hw-card"><div class="hw-header"><span class="hw-num">서답형 1</span><span class="hw-topic">자유낙하+수평투사 (변별) · 5점</span></div><div class="hw-img-wrap" onclick="openLightbox('handwritten/hwS01.jpg')"><img src="handwritten/hwS01.jpg" alt="서답형1 손풀이" loading="lazy"></div><div class="hw-zoom-hint">🔍 클릭하면 확대됩니다</div></div>
+    </div>
+  </section>
+
+  <section id="s9">
+    <div class="section-title"><span class="num">9</span>여의도고 출제 패턴 인사이트</div>
+    <div class="insight"><div class="insight-title">① 그래프·표·흐름도 자료 해석 비중 높음</div><div class="insight-body">25문항 중 <b>11문항이 그래프·표·흐름도</b> 자료 제시. 단순 암기보다 자료 해석 훈련이 핵심.</div></div>
+    <div class="insight"><div class="insight-title">② 복합 개념 변별 — 단일 개념으로는 안 풀림</div><div class="insight-body">변별 문항 6개 모두 단일 개념이 아닌 2~3개 결합. 단원 끝낼 때마다 "연결되는 다른 단원"을 의식해야 함.</div></div>
+    <div class="insight warn"><div class="insight-title">⚠️ ③ 직관 함정 다수 — 보기 ㄷ 주의</div><div class="insight-body">"동시에 도달=시간 같다"(객4), "수소 흡수선=수소만 존재"(객20) 같은 직관 오해 유도. <b>"항상·반드시·모두" 같은 단정 표현</b>은 의심하고 반례 한 번 떠올리기.</div></div>
+    <div class="insight warn"><div class="insight-title">⚠️ ④ 서답형 풀이과정 채점 — 답만 맞으면 안 됨</div><div class="insight-body">서1·서2·서5 모두 [풀이과정 서술]·[근거 포함] 명시. 답만 쓰면 <b>부분점수 차감</b>. 공식·과정·이유 3단 구조 필수.</div></div>
+    <div class="insight"><div class="insight-title">⑤ 보기 조건·서술 조건 정확히 따르기</div><div class="insight-body">서2 "각 반응이 일어나는 상대적 온도 비교 포함", 서5(2) "A를 포함하여 설명" 등 <b>구체적 조건</b>이 붙음. 조건 누락 시 만점 불가.</div></div>
+  </section>
+
+  <section id="s10">
+    <div class="section-title"><span class="num">10</span>점수 구간별 의미 + 학교 공식 분할점수</div>
+    <div class="grade-box">
+      <h3>📊 여의도고 공식 성취평가 분할점수 (통합과학1)</h3>
+      <div class="src">출처: 여의도고등학교 가정통신문 (2026.4.21) — 이수단위 4 / 추정분할</div>
+      <div class="grade-row">
+        <div class="grade-cell"><div class="g">A</div><div class="s">78.4점↑</div></div>
+        <div class="grade-cell"><div class="g">B</div><div class="s">66.01점↑</div></div>
+        <div class="grade-cell"><div class="g">C</div><div class="s">54.87점↑</div></div>
+        <div class="grade-cell"><div class="g">D</div><div class="s">41.62점↑</div></div>
+        <div class="grade-cell"><div class="g">E</div><div class="s">19.87점↑</div></div>
+      </div>
+    </div>
+    <div class="score-grid">
+      <div class="score-tier tier-low"><div class="tier-label">기본 개념 충실 시</div><div class="tier-score">~ 65점</div><div class="tier-desc">하 등급 35점 + 중 일부 정복으로 C(54.87)·B(66.01) 진입권</div></div>
+      <div class="score-tier tier-mid"><div class="tier-label">응용까지 풀어낼 시</div><div class="tier-score">~ 77점</div><div class="tier-desc">중 등급 42.2점 모두 정복 + 자료해석 능숙 → B(66.01) 안정</div></div>
+      <div class="score-tier tier-high"><div class="tier-label">변별 정복 시 (A)</div><div class="tier-score">78점+</div><div class="tier-desc">변별 6문항(상 22.8점) 중 4개 이상 → A(78.4) 진입</div></div>
+    </div>
+    <div class="card" style="margin-top: 14px;">
+      <p>📌 <b>난이도별 점수 분포</b> — 하 35점 / 중 42.2점 / 상 22.8점. 즉 <b>중 등급(자료해석·복합 개념)을 얼마나 잡느냐가 핵심</b>입니다. 변별(상) 영역은 수평투사·분류흐름도·카탈레이스·흡수스펙트럼·서답형 풀이과정 — 이 5가지 패턴을 별도 훈련해야 도전 가능.</p>
+    </div>
+  </section>
+
   <div class="academy-footer">
     <div class="af-name">최과학 과학전문학원</div>
-    <div class="af-desc">여의도고 1학년 통합과학1 · 2026 1학기 중간 기출분석 & 기말 대비 전략</div>
+    <div class="af-desc">여의도고 1학년 통합과학1 · 1학기 기말 대비 전략 & 1학기 중간 기출분석</div>
     <div class="af-links">
       <a href="http://app.choisci.com" target="_blank" class="af-btn af-home">🏠 학원 홈페이지</a>
       <a href="http://pf.kakao.com/_ximxdfG/chat" target="_blank" class="af-btn af-kakao">💬 카톡 상담 채널</a>
@@ -601,95 +494,36 @@
   </div>
 
   <footer>
-    분석 기준일 : 2026.4.30 · 출제 학교 : 여의도고등학교<br>
+    분석 기준일 : 2026.5.1 · 출제 학교 : 여의도고등학교<br>
     Powered by <b>최과학 과학전문학원</b> · 미영쌤 손풀이 답지 © 2026
   </footer>
 </div>
 
-<!-- 플로팅 버튼 -->
 <div class="floating-buttons">
   <a href="http://pf.kakao.com/_ximxdfG/chat" target="_blank" class="fab fab-kakao" title="카톡 상담">💬</a>
   <a href="http://app.choisci.com" target="_blank" class="fab fab-home" title="학원 홈페이지">🏠</a>
 </div>
 
-<!-- 라이트박스 -->
 <div id="lightbox" onclick="closeLightbox()">
   <div class="close-hint">✕ 닫기 (ESC)</div>
   <img id="lightbox-img" src="" alt="확대 이미지">
 </div>
 
 <script>
-  function openLightbox(src) {
-    document.getElementById('lightbox-img').src = src;
-    document.getElementById('lightbox').classList.add('active');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeLightbox() {
-    document.getElementById('lightbox').classList.remove('active');
-    document.body.style.overflow = '';
-  }
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeLightbox();
-  });
+  function openLightbox(src) { document.getElementById('lightbox-img').src = src; document.getElementById('lightbox').classList.add('active'); document.body.style.overflow = 'hidden'; }
+  function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); document.body.style.overflow = ''; }
+  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeLightbox(); });
 </script>
-
 <script>
-  // 단원별 출제 비중 - 도넛 차트
   new Chart(document.getElementById('unitChart'), {
     type: 'doughnut',
-    data: {
-      labels: [
-        'I-기본량과 측정 (12.8)',
-        'I-신호와 디지털 (3.7)',
-        'II-우주 초기 (11.9)',
-        'II-지구·생명체 (13.1)',
-        'II-원소의 주기성 (15.8)',
-        'III-역학 시스템 (17.7)',
-        'III-생명시스템 (15.7)',
-        'III-효소 (9.3)'
-      ],
-      datasets: [{
-        data: [12.8, 3.7, 11.9, 13.1, 15.8, 17.7, 15.7, 9.3],
-        backgroundColor: ['#1e3a5f', '#2c5282', '#4a6fa5', '#5a8bbf', '#f4a261', '#e76f51', '#2a9d8f', '#264653'],
-        borderColor: '#fff',
-        borderWidth: 3
-      }]
-    },
-    options: {
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: {
-        legend: {
-          position: 'bottom',
-          labels: { font: { size: 10, family: "'Noto Sans KR'" }, padding: 6, boxWidth: 10 }
-        },
-        tooltip: { callbacks: { label: function(ctx) { return ctx.label + ' = ' + ctx.parsed + '점'; } } }
-      }
-    }
+    data: { labels: ['I-기본량과 측정 (12.8)','I-신호와 디지털 (3.7)','II-우주 초기 (11.9)','II-지구·생명체 (13.1)','II-원소의 주기성 (15.8)','III-역학 시스템 (17.7)','III-생명시스템 (15.7)','III-효소 (9.3)'], datasets: [{ data: [12.8, 3.7, 11.9, 13.1, 15.8, 17.7, 15.7, 9.3], backgroundColor: ['#1e3a5f', '#2c5282', '#4a6fa5', '#5a8bbf', '#f4a261', '#e76f51', '#2a9d8f', '#264653'], borderColor: '#fff', borderWidth: 3 }] },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom', labels: { font: { size: 10, family: "'Noto Sans KR'" }, padding: 6, boxWidth: 10 } }, tooltip: { callbacks: { label: function(ctx) { return ctx.label + ' = ' + ctx.parsed + '점'; } } } } }
   });
-
-  // 난이도 분포 - 막대 차트
   new Chart(document.getElementById('diffChart'), {
     type: 'bar',
-    data: {
-      labels: ['하 (기본)', '중 (응용)', '상 (변별)'],
-      datasets: [{
-        label: '점수',
-        data: [35, 42.2, 22.8],
-        backgroundColor: ['#2a9d8f', '#f4a261', '#e63946'],
-        borderRadius: 8,
-        barPercentage: 0.6
-      }]
-    },
-    options: {
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: { legend: { display: false }, tooltip: { callbacks: { label: function(ctx) { return ctx.parsed.y + '점'; } } } },
-      scales: {
-        y: { beginAtZero: true, max: 50, ticks: { font: { size: 11 }, callback: function(v) { return v + '점'; } }, grid: { color: '#e8edf3' } },
-        x: { ticks: { font: { size: 12, family: "'Noto Sans KR'" } }, grid: { display: false } }
-      }
-    }
+    data: { labels: ['하 (기본)', '중 (응용)', '상 (변별)'], datasets: [{ label: '점수', data: [35, 42.2, 22.8], backgroundColor: ['#2a9d8f', '#f4a261', '#e63946'], borderRadius: 8, barPercentage: 0.6 }] },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: function(ctx) { return ctx.parsed.y + '점'; } } } }, scales: { y: { beginAtZero: true, max: 50, ticks: { font: { size: 11 }, callback: function(v) { return v + '점'; } }, grid: { color: '#e8edf3' } }, x: { ticks: { font: { size: 12, family: "'Noto Sans KR'" } }, grid: { display: false } } } }
   });
 </script>
 
